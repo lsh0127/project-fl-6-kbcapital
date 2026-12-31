@@ -1,0 +1,151 @@
+@charset "utf-8";
+/* version1.9 / 2018-05-30 */
+
+/******************************************************
+    layout common
+****************************************** ************/
+#layout { width: 100%; height: 100%; box-sizing: border-box; }
+
+/******************************************************
+    quick_menu
+******************************************************/
+div.quick_dim { display: none; z-index: 300; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #000000; opacity: 0.5; filter:alpha(opacity=50) -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; /* IE 8 */}
+#quick { z-index: 310; position: fixed; top: 0; right: 0; background: #fff; }
+div#quick div.quick_close { display: none; position: absolute; top: 10px; right: 10px; width: 38px; height: 38px; background: url('../images/layout/quick_close.png') no-repeat; cursor: pointer }
+div#quick div.quick_menu { position: absolute; top: 50%; right: 10px; margin-top: -65px; }
+div#quick div.quick_menu ul li { display: block; cursor: pointer; width: 73px; height: 65px; }
+div#quick div.quick_menu ul li.quick_cal_open { background: url('../images/layout/quick_menu01.png') no-repeat }
+div#quick div.quick_menu ul li.quick_cal_open.on { background: url('../images/layout/quick_menu01_on.png') no-repeat }
+div#quick div.quick_menu ul li.quick_talk_open { background: url('../images/layout/quick_menu02.png') no-repeat }
+div#quick div.quick_menu ul li.quick_talk_open.on { background: url('../images/layout/quick_menu02_on.png') no-repeat }
+div#quick div.quick_cal { display: none; position: absolute; top: 0px; left: 0px; width: 850px; background: #ffffff; padding:50px; overflow-y: auto; box-sizing: border-box; }
+div#quick div.quick_talk { display: none; position: absolute; top: 0px; left: 0px; width: 390px; background: #ffffff; padding:50px; overflow-y: auto; box-sizing: border-box;}
+
+
+
+/******************************************************
+    header
+******************************************************/
+/* layout */
+div#header { position: relative; width: 100%; min-width: 1240px; box-sizing: border-box; background: #353b47; color: #fff; }
+div#header:after { z-index: 10; content: ' '; display: block; position: absolute; top: 0; right: 0; width: 20px; height: 100%; background: #353b47; }
+div#header div.header_wrapper { overflow-y: scroll; width: 100%; }
+/*div#header.float { z-index: 200; position: absolute; top:0; left: 0; }*/
+div#header div.header_wrap { max-width: 1240px; width: 100%; height: 100%; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+
+/* gnb - layout */
+div#header div.gnb_wrap:after { content: ' '; display: block; clear: both; }
+div#header div.gnb_wrap div.logo_area { float: left; padding: 27px 0 25px; }
+div#header div.gnb_wrap div.log_info { float: right; padding: 23px 0 15px; }
+
+/* gnb - 로고영역 */
+div#header div.logo_area > * { float: left; }
+div#header div.logo_area:after { content: ' '; display: block; clear: both; }
+/* gnb - 로고영역(공지사항) */
+div#header div.notice_wrap { display: inline-block; margin-left: 10px; padding: 8px 11px; box-sizing: border-box; border-radius: 5px; font-size: 11px; color: #6d7480; line-height: 1; background: #2d323c; }
+div#header div.notice_wrap span.notice { position: relative; }
+div#header div.notice_wrap span.notice:after { content: ' '; display: inline-block; position: relative; top: -1px; margin: 0 5px; width: 1px; height: 6px; background: #6d7480; }
+div#header div.notice_wrap span.notice_conts { color: #c4c4c4; }
+
+/* gnb - 프로파일 */
+div#header div.log_info > * { float: left; }
+div#header div.log_info:after { content: ' '; display: block; clear: both; }
+/* gnb - 프로파일(사진, 설정버튼) */
+div#header div.profile_img_wrap .btn_profile_setting { border: none; width: 24px; height: 24px; margin: 1px 5px 0 0; background: url('../images/layout/btn_profile_setting.png') no-repeat; background-size: 100%; cursor: pointer; text-indent: -9999px; }
+
+/* gnb - 프로파일(지점정보, 이름) */
+div#header div.profile_info_wrap { padding: 6px 6px 0; }
+div#header div.profile_info_wrap div.profile_info { color: #c4c4c4; }
+div#header div.profile_info_wrap div.last_log { padding-top: 3px; font-size: 11px; color: #6d7480;  }
+/* gnb - 프로파일(로그아웃 버튼) */
+div#header .eb_btn_logout { margin-top: 2px; padding: 0 12px; height: 22px; line-height: 25px; border-radius: 25px; font-size: 11px; color: #ffffff; background: #565b66; cursor: pointer; }
+div#header .eb_btn_logout:link, div#header .eb_btn_logout:active, div#header .eb_btn_logout:hover, div#header .eb_btn_logout:visited { color: #ffffff; }
+
+
+/* sub header */
+div#header div.subheader { font-family:'KBFGText'; }
+div#header div.subheader:after { content: ' '; display: block; clear: both; }
+/* sub header - 채널정보 타이틀 */
+div#header div.subheader_title { display: inline-block; padding-top: 5px; font-size: 26px; font-weight: 100; }
+/* sub header - 메뉴 */
+div#header div.header_menu { float: right; }
+div#header div.header_menu > ul { display: table; }
+div#header div.header_menu > ul > li { display: table-cell; height: 50px; padding: 0 24px; box-sizing: border-box; font-size: 15px; vertical-align: middle; }
+div#header div.header_menu > ul.administrator > li { display: table-cell; height: 50px; padding: 0 20px; box-sizing: border-box; font-size: 15px; vertical-align: middle; }
+div#header div.header_menu > ul > li:last-child { padding-right: 0; }
+div#header div.header_menu > ul > li > a { display: table; position: relative; width: 100%; height: 100%; padding: 10px 0; box-sizing: border-box; text-align: center; color: #9e9fa3; }
+div#header div.header_menu > ul > li.on > a { color: #ffcc69; font-weight: normal; }
+div#header div.header_menu > ul > li.on > a:before { content: ' '; position: absolute; bottom: 0; left: 0; width: 100%; height: 3px; background: #ffcc69; }
+div#header div.header_menu > ul > li > a > span { display: table-cell; vertical-align: middle; }
+
+
+/******************************************************
+    프로세스 바
+******************************************************/
+div.process_bar_area { position: relative; width: 100%; min-width: 1240px; box-sizing: border-box; background: #2a2f3b; }
+/*div.process_bar_area.float { z-index: 100; position: absolute; left: 0; }*/
+/* 프로세스 바 - 상단바 레이아웃*/
+div.process_bar_area div.process_bar { position: relative; max-width: 1240px; width: 100%; margin: 0 auto; padding: 0 20px; box-sizing: border-box; color: #ffffff; text-align: center; }
+div.process_bar_area div.process_bar:after { content: ' '; display: block; clear: both; }
+div.process_bar_area div.process_bar div.customer_wrap { float: left; padding: 21px 0; }
+div.process_bar_area div.process_bar div.limit_step_wrap { /*float: right;*/ padding: 15px 0 12px; }
+
+/* 프로세스 바 - 컨텐츠영역 */
+div.process_bar_area div.limit_container { width: 100%; min-width: 1240px; background: #ffffff;}
+div.process_bar_area div.container_wrap { max-width: 1240px; height: 100%; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+div.process_bar_area div.container_wrap div.contents_area { }
+div.process_bar_area div.container_wrap div.contents_area div.contents { padding: 20px; }
+/* 프로세스 바 - 선택한 리스트 고객정보 */
+div.process_bar_area div.customer_wrap > * { display: inline-block; vertical-align: middle; }
+div.process_bar_area div.customer_wrap div.icon_wrap { margin-right: 10px; }
+div.process_bar_area div.customer_info > * { line-height: 24px; }
+div.process_bar_area div.customer_info .customer .customer_name:after { content: ' '; display: inline-block; position: relative; top: 1px; width: 1px; height: 13px; margin: 0 10px; background: #555962; }
+/* 프로세스 바 - 진행스탭 */
+div.process_bar_area div.limit_step_wrap > * { vertical-align: top; }
+div.process_bar_area div.limit_step { display: inline-block; }
+div.process_bar_area div.limit_step > ul { overflow: hidden; position: relative; display: inline-block; font-size: 0; border-radius: 3px; }
+div.process_bar_area div.limit_step > ul > li { position: relative; display: inline-block; width: 200px; line-height: 36px; text-align: center; font-size: 13px; color: #6d7480; background: #1d222c; }
+div.process_bar_area div.limit_step > ul > li + li { border-left: solid 2px #2a2f3b;; }
+div.process_bar_area div.limit_step > ul > li + li:after { content: ' '; display: block; position: absolute; left: -2px; top: 50%; margin-top: -6px; width: 7px; height: 12px; background: url('../images/layout/step_arrow_right.png') no-repeat; background-size: 100%; }
+div.process_bar_area div.limit_step > ul > li.on { background: #5ab4fa; font-weight: bold; color: #ffffff; }
+div.process_bar_area div.limit_step > ul > li.on + li:after {  background: url('../images/layout/step_arrow_right_on.png') no-repeat; background-size: 100%; }
+/* 프로세스 바 - 토글버튼 */
+div.process_bar_area .btn_toggle_limit { width: 36px; height: 36px; margin-left: 10px; border-radius: 3px; background: #1d222c url('../images/layout/btn_limit.png') no-repeat center; background-size: 13px; cursor: pointer;}
+div.process_bar_area.fixed .btn_toggle_limit { background: #1d222c url('../images/layout/btn_limit_on.png') no-repeat center; background-size: 16px; }
+
+
+/******************************************************
+    container
+******************************************************/
+div#container:before { content : ''; display: block; width: 100%; }
+div#container { position: relative; width: 100%; min-width: 1240px; box-sizing: border-box; }
+div#container div.container_wrap {  overflow-y:scroll; overflow-x: hidden; height: 100%; box-sizing: border-box; }
+div#container div.container_wrap div.contents_area { max-width: 1240px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+div#container div.container_wrap div.contents_area div.contents { position: relative; padding: 30px 0 40px; min-height: 100%; box-sizing: border-box; }
+div#container div.container_wrap div.contents_area div.contents:after { content: ' '; display: block; clear: both; }
+
+
+/******************************************************
+    footer
+******************************************************/
+#footer {  width: 100%; border-top: 1px solid #e5e5e5; box-sizing: border-box; background: #e7e7e7; color: #707070; font-size: 12px; }
+/*#footer.fixedBot { bottom: 0;  }*/
+div#footer div.footer_wrap { max-width: 1240px; width: 100%; height: 100%; margin: 0 auto; padding: 17px 20px; box-sizing: border-box; text-align: center; }
+
+div#footer div.footer_conts .copyrihgt { margin-left: 6px; font-family: 'dotum'; font-size: 12px; line-height: 16px; color: #707070; }
+div#footer div.footer_conts .copyrihgt .point { color: #fcaf17; }
+
+
+/******************************************************
+    20200522 수정 - 상담관리
+******************************************************/
+/* container */
+div#container div.container_wrap div.contents_area div.contents {width:1200px;}
+
+/* 상담관리 */
+div#container div.container_wrap div.contents_area.full {width:auto; max-width:none;}
+div#container div.container_wrap div.contents_area.full div.contents {width:auto;}
+div#container div.container_wrap div.contents_area.full .half_wrap3 .half_left {width:390px;}
+div#container div.container_wrap div.contents_area.full .half_wrap3 .half_right {width:calc(100% - 410px);}
+div.title_pack_tbl .title_summary.ty2 {padding:0;}
+.scroll_made_long.ty2 .scroll_made_wrap .scroll_inner_long{height: 604px;}

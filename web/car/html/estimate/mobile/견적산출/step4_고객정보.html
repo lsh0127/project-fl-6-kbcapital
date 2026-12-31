@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/mobile/css/import.css">
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/swiper_custom.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/common.js"></script>
+</head>
+
+<body class="bg_colr">
+	<!-- header -->
+	<div class="header">
+		<h1 class="tit1">견적산출</h1>
+		<h2 class="tit2">렌트</h2>
+		<a href="#none" class="btn_home">홈</a>
+		<a href="#none" class="btn_back">뒤로</a>
+	</div>
+	<!-- //header -->
+
+	<div class="container">
+		<div class="contents">
+			<!-- 견적산출 step 상태 영역 -->
+			<div class="step_progress_area">
+				<h3 class="tit">4. 고객정보</h3>
+				<ol class="step_state">
+					<!-- ==============================
+						해당 step : li.active
+						지난 step : li.on
+					============================== -->
+					<li class="on"><a href="#none">1</a></li>
+					<li class="on"><a href="#none">2</a></li>
+					<li class="on"><a href="#none">3</a></li>
+					<li class="active"><a href="#none">4</a></li>
+				</ol>
+			</div>
+			<!-- //견적산출 step 상태 영역 -->
+
+			<div class="section bg">
+				<div class="toggle_wrap ty3 ">
+					<div class="toggle_top">
+						<h4 class="tit_dot">차량 선택</h4>
+						<div class="bx_select_car">
+							<a href="#none" class="active"><span class="tit">현대 2017 포터 현대 포터2</span><span class="side">변경</span></a>
+						</div>
+						<div class="bx_select_car">
+							<a href="#none"><span class="tit">견적을 산출할 차량을 선택하세요.</span><span class="side">변경</span></a>
+						</div>
+						
+						<div class="bx_con">
+							<dl class="total_pay_area">
+								<dt>총 취득원가</dt>
+								<dd><strong class="">284,200,000</strong>원</dd>
+							</dl>
+						</div>
+						<a href="#none" class="btn_toggle open">토글열기</a>
+					</div>
+					<div class="toggle_con">
+						<h4 class="tit_article">상세정보 <span>(단위 원)</span></h4>
+						<div class="article">
+							<h5 class="tit_caption">옵션</h5>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width: 34%">
+									<col style="width: 33%">
+									<col style="width: 33%">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>기본옵션</th>
+										<td colspan="2" class="txt_r">500,000</td>
+									</tr>
+									<tr>
+										<th>컴포트</th>
+										<td colspan="2" class="txt_r">500,000</td>
+									</tr>
+									<tr>
+										<th>외장색상</th>
+										<td class="txt_c">플라티늄 그라파이트</td>
+										<td class="txt_r">500,000</td>
+									</tr>
+									<tr>
+										<th>내장색상</th>
+										<td class="txt_c">블랙</td>
+										<td class="txt_r">0</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="article">
+							<h5 class="tit_caption">상품</h5>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width: 34%">
+									<col style="width: 33%">
+									<col style="width: 33%">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>상품구분</th>
+										<td colspan="2" class="txt_c">운용</td>
+									</tr>
+									<tr>
+										<th>출고/할인금액</th>
+										<td class="txt_c">대리점</td>
+										<td class="txt_r">0</td>
+									</tr>
+									<tr>
+										<th>탁송방식</th>
+										<td class="txt_c">위탁사 탁송</td>
+										<td class="txt_r">0</td>
+									</tr>
+									<tr>
+										<th>출하장</th>
+										<td colspan="2" class="txt_c">화성</td>
+									</tr>
+									<tr>
+										<th>탁송지</th>
+										<td colspan="2" class="txt_c">서울</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="article">
+							<h5 class="tit_caption">용품</h5>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width: 34%">
+									<col style="width: 33%">
+									<col style="width: 33%">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>측후면 썬팅</th>
+										<td colspan="2" class="txt_r">3,000,000</td>
+									</tr>
+									<tr>
+										<th>블랙박스</th>
+										<td colspan="2" class="txt_r">200,000</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<!-- 금융정보 -->
+			<div class="section bg">
+				<div class="section_top">
+					<div class="bx_tit">
+						<strong>금융정보</strong>
+					</div>
+					<!-- 비활성화시 class="disabled" 추가 -->
+					<a href="#none" class="btn btn_col2 ty1 rnd">상담등록</a>
+				</div>
+				<dl class="pd_code_box">
+					<dt>상품코드</dt>
+					<dd>일반(개인채널)</dd>
+				</dl>
+				<div class="estimate_list">
+					<!-- 견적서01 -->
+					<div class="toggle_sel_bx">
+						<button type="button" class="toggle_top">
+							<span class="title">견적서 01</span>
+							<span class="cont">
+								<span><em>1,308,000</em>원</span>월 납입료
+							</span>
+							<a href="#none" class="btn_toggle open">토글열기</a>
+						</button>
+						<div class="toggle_con">
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width: 39%">
+									<col style="width: 61%">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>리스기간</th>
+										<td class="txt_r">48<span class="unit">개월</span></td>
+									</tr>
+									<tr>
+										<th>기본선수금</th>
+										<td class="txt_r">차량가격 기준</td>
+									</tr>
+									<tr>
+										<th rowspan="2">차량선수금</th>
+										<td class="txt_r">10<span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r">6,310,000<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th>신청금액</th>
+										<td class="txt_r">48,000,000<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th rowspan="2">유예율</th>
+										<td class="txt_r"><span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r"><span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th>적용금리</th>
+										<td class="txt_r">4.85<span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<th>월 리스료</th>
+										<td class="txt_r">1,148,380<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th rowspan="2">(선납금)<br>예상할인율<br>/금액</th>
+										<td class="txt_r"><span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r"></td>
+									</tr>
+									<tr>
+										<th><strong>고객<br>초기납입금</strong></th>
+										<td class="txt_r"><strong class="ty2">45,080,000</strong><span class="unit">%</span></td>
+									</tr>
+								</tbody>
+							</table>
+							<p class="txt_r"><span class="txt_notice">매니저의 승인이 필요합니다.</span></p>
+						</div>
+						<div class="es_list">
+							<strong class="title">견적서 내역</strong>
+							<span class="cont">
+								<span>36개월</span><span>1.5만km</span><br>
+								<span>보증금 20%</span><span>선납금 10%</span><span>잔가 46%</span>
+							</span>
+						</div>
+					</div>
+					<!-- //견적서01 -->
+
+					<!-- 견적서02 -->
+					<div class="toggle_sel_bx">
+						<button type="button" class="toggle_top">
+							<span class="title">견적서 02</span>
+							<span class="cont">
+								<span><em>1,308,000</em>원</span>월 납입료
+							</span>
+							<a href="#none" class="btn_toggle open">토글열기</a>
+						</button>
+						<div class="toggle_con">
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width: 39%">
+									<col style="width: 61%">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>리스기간</th>
+										<td class="txt_r">48<span class="unit">개월</span></td>
+									</tr>
+									<tr>
+										<th>기본선수금</th>
+										<td class="txt_r">차량가격 기준</td>
+									</tr>
+									<tr>
+										<th rowspan="2">차량선수금</th>
+										<td class="txt_r">10<span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r">6,310,000<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th>신청금액</th>
+										<td class="txt_r">48,000,000<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th rowspan="2">유예율</th>
+										<td class="txt_r"><span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r"><span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th>적용금리</th>
+										<td class="txt_r">4.85<span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<th>월 리스료</th>
+										<td class="txt_r">1,148,380<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th rowspan="2">(선납금)<br>예상할인율<br>/금액</th>
+										<td class="txt_r"><span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r"></td>
+									</tr>
+									<tr>
+										<th><strong>고객<br>초기납입금</strong></th>
+										<td class="txt_r"><strong class="ty2">45,080,000</strong><span class="unit">%</span></td>
+									</tr>
+								</tbody>
+							</table>
+							<p class="txt_r"><span class="txt_notice">매니저의 승인이 필요합니다.</span></p>
+						</div>
+						<div class="es_list">
+							<strong class="title">견적서 내역</strong>
+							<span class="cont">
+								<span>36개월</span><span>1.5만km</span><br>
+								<span>보증금 20%</span><span>선납금 10%</span><span>잔가 46%</span>
+							</span>
+						</div>
+					</div>
+					<!-- //견적서02 -->
+					
+					<!-- 견적서03 -->
+					<div class="toggle_sel_bx">
+						<button type="button" class="toggle_top">
+							<span class="title">견적서 03</span>
+							<span class="cont">
+								<span><em>1,308,000</em>원</span>월 납입료
+							</span>
+							<a href="#none" class="btn_toggle open">토글열기</a>
+						</button>
+						<div class="toggle_con">
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width: 39%">
+									<col style="width: 61%">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>리스기간</th>
+										<td class="txt_r">48<span class="unit">개월</span></td>
+									</tr>
+									<tr>
+										<th>기본선수금</th>
+										<td class="txt_r">차량가격 기준</td>
+									</tr>
+									<tr>
+										<th rowspan="2">차량선수금</th>
+										<td class="txt_r">10<span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r">6,310,000<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th>신청금액</th>
+										<td class="txt_r">48,000,000<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th rowspan="2">유예율</th>
+										<td class="txt_r"><span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r"><span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th>적용금리</th>
+										<td class="txt_r">4.85<span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<th>월 리스료</th>
+										<td class="txt_r">1,148,380<span class="unit">원</span></td>
+									</tr>
+									<tr>
+										<th rowspan="2">(선납금)<br>예상할인율<br>/금액</th>
+										<td class="txt_r"><span class="unit">%</span></td>
+									</tr>
+									<tr>
+										<td class="txt_r"></td>
+									</tr>
+									<tr>
+										<th><strong>고객<br>초기납입금</strong></th>
+										<td class="txt_r"><strong class="ty2">45,080,000</strong><span class="unit">%</span></td>
+									</tr>
+								</tbody>
+							</table>
+							<p class="txt_r"><span class="txt_notice">매니저의 승인이 필요합니다.</span></p>
+						</div>
+						<div class="es_list">
+							<strong class="title">견적서 내역</strong>
+							<span class="cont">
+								<span>36개월</span><span>1.5만km</span><br>
+								<span>보증금 20%</span><span>선납금 10%</span><span>잔가 46%</span>
+							</span>
+						</div>
+					</div>
+					<!-- //견적서03 -->
+				</div>
+			</div>
+			<!-- //금융정보 -->
+
+			<!-- 고객정보 -->
+			<div class="section">
+				<div class="section_top">
+					<div class="bx_tit">
+						<strong>고객정보</strong>
+					</div>
+					<div class="bx_side">
+						선택입력사항이지만, 상담등록 이동시 <span class="txt_tip">필수입력</span>
+					</div>
+				</div>
+				<div class="article">
+					<div class="estimate_list">
+						<div class="toggle_wrap ty4 active">
+							<button type="button" class="toggle_top">
+								<span class="title">고객정보 입력</span>
+								<span class="name">VVIP</span>
+								<a href="#none" class="btn_toggle close">토글닫기</a>
+							</button>
+							<div class="toggle_con">
+								<div class="field_wrap">
+									<div class="field">
+										<strong class="tit_legend">고객구분</strong>
+										<div class="group_row">
+											<ul class="list_tog_btn ty4 case2">
+												<li><a href="#none" class="active">개인</a></li>
+												<li><a href="#none">법인사업자</a></li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="field_wrap">
+									<div class="field">
+										<!-- 
+											필수요소 아이콘 : class="ic_essential" 추가
+										-->
+										<strong class="tit_legend ic_essential">고객명</strong>
+										<div class="group_row">
+											<input type="text" placeholder="VVIP">
+										</div>
+									</div>
+								</div>
+
+								<div class="field_wrap">
+									<div class="field">
+										<strong class="tit_legend ic_essential">휴대폰번호</strong>
+										<div class="group_row">
+											<input type="text" value="010-">
+											<a href="#none" class="btn btn_ic_phone">검색</a>
+										</div>
+									</div>
+								</div>
+
+								<div class="field_wrap">
+									<div class="field">
+										<strong class="tit_legend ic_essential">사업자번호</strong>
+										<div class="group_row">
+											<input type="text" value="123-12345-12">
+										</div>
+									</div>
+								</div>
+
+								<div class="field_wrap">
+									<div class="field">
+										<strong class="tit_legend">신용정보조회</strong>
+										<div class="group_row">
+											<table class="tbl_write">
+												<colgroup>
+													<col style="width: 30%">
+													<col style="width: auto">
+													<col style="width: 35%">
+												</colgroup>
+												<tbody>
+													<tr>
+														<th>동의부여</th>
+														<td colspan="2" class="txt_l">
+															-
+															<a href="#none" class="btn btn_col1 ty1 rnd">고객검색</a>
+														</td>
+													</tr>
+													<tr>
+														<th>조회방식</th>
+														<td colspan="2" class="txt_l">
+															<div class="group_rdo">
+																<label><input type="radio" checked>URL</label>
+																<label><input type="radio">ARS</label>
+															</div>
+														</td>
+													</tr>
+												</tbody>
+											</table>
+										</div>
+										<div class="txt_r">
+											<a href="#none" class="btn_col1 ty1 rnd">신용정보조회 동의요청</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div> 
+					</div>
+				</div>
+			</div>
+			<!-- 고객정보 -->
+
+			<!-- section_btm_fixed -->
+			<div class="section_btm_fixed">
+				<div class="btn_wrap2">
+					<a href="#none" class="btn_col2 ty4">임시저장</a>
+					<a href="#none" class="btn_col3 ty4">견적서 저장</a>
+				</div>
+			</div>
+			<!-- //section_btm_fixed -->
+		</div>
+	</div>
+</body>
+</html>

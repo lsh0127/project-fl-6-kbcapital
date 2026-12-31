@@ -1,0 +1,7 @@
+@charset 'utf-8';
+
+/* 기존 css파일 불러오기 위한 임시 파일 추후 삭제*/
+@import url('../../../css/ui_layout.css');
+@import url('../../../css/ui_common.css');
+@import url('../../../css/ui_plugin.css');
+@import url('../../../css/ui_contents.css');

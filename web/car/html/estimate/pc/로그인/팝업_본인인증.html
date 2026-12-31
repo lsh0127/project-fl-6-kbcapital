@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents_my inner_center">
+			<a href="#none" onclick="openPopup(certifyMyself);">popup open</a>
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+
+	<!-- layer_wrap -->
+	<div id="certifyMyself" class="layer_wrap case3">
+		<div class="pop_header">
+			<h2 class="tit">본인인증</h2>
+			<a href="#none" class="btn_close btnClosePop">닫기</a>
+		</div>
+		<div class="pop_contents">
+			<!-- tab_wrap -->
+			<div class="tab_wrap ty1 layerTab">
+				<div class="tab_tit case2">
+					<ul>
+						<li><a href="#none" class="active">휴대폰</a></li>
+						<li><a href="#none">카드</a></li>
+					</ul>
+				</div>
+
+				<div class="txt_bg_bx">
+					<p class="txt_notice bul">본인 인증 시 타인의 명의를 도용할 경우 “정보통신망법 제49조 및 제71조의 11”에 의거 <br>5년 이하의 징역 또는 5천만원 이하의 벌금에 처할 수 있습니다.</p>
+				</div>
+
+				<div class="tab_con_wrap">
+					<!-- tab_con : 휴대폰 ============================== -->
+					<div class="tab_con active">
+						<div class="certification_wrap">
+							<div class="bx_bdr_field ty2">
+								<ul class="chk_list_wrap">
+									<li class="total">
+										<label><input type="checkbox" class="ty2">휴대폰 본인확인 약관 전체동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">개인정보수집이용 동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">개인정보 제공동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">고유식별정보 처리동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">통신사 서비스 이용약관</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+								</ul>
+							</div>
+							<div class="bx_bdr_field">
+								<!-- 이름/국적 -->
+								<div class="input_field">
+									<strong class="title">이름/국적</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="이름 입력" >
+										<ul class="list_tog_btn btn_ty1">
+											<li><a href="#none" class="btn_col1 ty2 active">내국인</a></li>
+											<!-- 고정값 있을 경우 선택 외 disabled 클래스 추가 -->
+											<li><a href="#none" class="btn_col1 ty2">외국인</a></li>
+										</ul>
+									</div>
+								</div>
+								<!-- //이름/국적 -->
+								<!-- 생년월일/성별 -->
+								<div class="input_field">
+									<strong class="title">생년월일/성별</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="생년월일(6자리) 입력" >
+										<ul class="list_tog_btn btn_ty1">
+											<li><a href="#none" class="btn_col1 ty2 active">남</a></li>
+											<!-- 고정값 있을 경우 선택 외 disabled 클래스 추가 -->
+											<li><a href="#none" class="btn_col1 ty2">여</a></li>
+										</ul>
+									</div>
+								</div>
+								<!-- //생년월일/성별 -->
+								<!-- 통신사 -->
+								<div class="input_field">
+									<strong class="title">통신사</strong>
+									<div class="cont">
+										<ul class="list_tog_btn btn_ty1">
+											<li><a href="#none" class="btn_col1 ty2 active">SKT</a></li>
+											<li><a href="#none" class="btn_col1 ty2">KT</a></li>
+											<li><a href="#none" class="btn_col1 ty2">LG U+</a></li>
+											<li><label><input type="checkbox">알뜰폰</label></li>
+										</ul>
+									</div>
+								</div>
+								<!-- //통신사 -->
+								<!-- 휴대폰번호 -->
+								<div class="input_field">
+									<strong class="title">휴대폰번호</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="휴대폰번호 입력" >
+										<a href="#none" class="btn_col6 ty4">인증번호 발송</a>
+									</div>
+								</div>
+								<!-- //휴대폰번호 -->
+								<!-- 인증번호 -->
+								<div class="input_field">
+									<strong class="title">인증번호</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="인증번호 입력" >
+										<em class="time">02:59</em>
+									</div>
+								</div>
+								<!-- //인증번호 -->
+							</div>
+						</div>
+					</div>
+					<!-- //tab_con : 휴대폰 ============================== -->
+
+					<!-- tab_con : 카드 ============================== -->
+					<div class="tab_con ">
+						<div class="certification_wrap">
+							<div class="bx_bdr_field">
+								<!-- 카드사 -->
+								<div class="input_field">
+									<strong class="title">카드사</strong>
+									<div class="cont">
+										<select>
+											<option selected="" disabled="" hidden="">국민카드</option>
+											<option>국민카드</option>
+										</select>
+										<span class="sel_bx">
+											<label><input type="checkbox"> AMEX</label>
+										</span>
+									</div>
+								</div>
+								<!-- //카드사 -->
+								<!-- 카드번호 -->
+								<div class="input_field">
+									<strong class="title">카드번호</strong>
+									<div class="cont">
+										<input type="text" class="inp_4bnd" >
+										<input type="text" class="inp_4bnd" >
+										<input type="text" class="inp_4bnd" >
+										<input type="text" class="inp_4bnd" >
+									</div>
+								</div>
+								<!-- //카드번호 -->
+								<!-- 이름 -->
+								<div class="input_field">
+									<strong class="title">이름</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="이름 입력" >
+									</div>
+								</div>
+								<!-- //이름 -->
+								<!-- 주민등록번호 -->
+								<div class="input_field">
+									<strong class="title">주민등록번호</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="앞 6자리 입력" >
+										<input type="text" class="inp_2bnd" placeholder="뒤 7자리 입력" >
+									</div>
+								</div>
+								<!-- //주민등록번호 -->
+								<!-- 휴대폰번호 -->
+								<div class="input_field">
+									<strong class="title">휴대폰번호</strong>
+									<div class="cont">
+										<input type="text" class="inp_2bnd" placeholder="휴대폰번호 입력" >
+									</div>
+								</div>
+								<!-- //휴대폰번호 -->
+							</div>
+							<div class="bx_bdr_field ty2">
+								<ul class="chk_list_wrap">
+									<li class="total">
+										<label><input type="checkbox" class="ty2">카드 본인확인 약관 전체동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+										<div class="layer_pop">
+											
+										</div>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">카드사 서비스 이용약관 동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">본인확인 서비스 이용약관 제공동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">개인정보 수집 및 이용약관 동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+									<li>
+										<label><input type="checkbox" class="ty2">고유식별정보 처리 동의</label>
+										<a href="#none" class="btn_rt_arrow2">자세히보기</a>
+									</li>
+								</ul>
+							</div>
+							<div class="txt_btn_bx">
+								<p>ARS 인증 전화 수신 후 입력한 카드의 비밀번호 앞 2자리를 입력하세요.</p>
+								<a href="#none" class="btn_col6 ty4">ARS 인증요청</a>
+							</div>
+						</div>
+					</div>
+					<!-- //tab_con : 카드 ============================== -->
+				</div>
+			</div>
+			<!-- //tab_wrap -->
+		</div>
+		<div class="pop_footer bdr_top">
+			<div class="btn_cen_wrap">
+				<a href="#none" class="btn_col1 ty4">취소</a>
+				<a href="#none" class="btn_col4 ty4">확인</a>
+			</div>
+		</div>
+	</div>
+	<!-- //layer_wrap -->
+</body>
+</html>

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+				<div class="gnb">
+					<div class="bx_move">
+						<a href="#none" class="btn_txt_arr">신차</a>
+					</div>
+					<div class="bx_infor">
+						<span class="user">KB캐피탈 영업부 차은우님</span>
+						<span class="date">마지막접속 : 18.01.31 16:20</span>
+					</div>
+					<div class="bx_btn">
+						<a href="#none" class="btn_ic_opt">설정</a>
+						<a href="#none" class="btn_col2 ty1 rnd">로그아웃</a>
+					</div>
+				</div>
+			</div>
+			<div class="article_btm">
+				<div class="nav">
+					<ul>
+						<li><a href="#none">상담관리</a></li>
+						<li><a href="#none">견적산출</a></li>
+						<li><a href="#none" class="active">견적목록</a></li>
+						<li><a href="#none">등록/설정관리</a></li>
+						<li><a href="#none">발주관리</a></li>
+						<li><a href="#none">약정관리</a></li>
+						<li><a href="#none">요청업무관리</a></li>
+						<li><a href="#none">실적/수수료조회</a></li>
+						<li><a href="#none">영업사원 등록</a></li>
+						<li><a href="#none">편의기능</a></li>
+						<li><a href="#none">공지사항</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<div class="cont_top">
+				<h3 class="tit_h3 side">견적상세</h3>
+				<div class="sum_estimate">
+					<span><strong>신차 [202002201236]</strong></span>
+					<span>[운용(금융_비대칭)] 중고차-기본 (JLR APO - 재금융)</span>
+				</div>
+			</div>
+			<div class="estimate_detail_wrap">
+				<div class="estimate_detail_top">
+					<div class="tbl_wrap">
+						<div class="tbl_top">
+							<h4 class="tit_caption">고객정보</h4>
+						</div>
+						<table class="tbl_write2">
+							<colgroup>
+								<col style="width:190px">
+								<col style="width:auto">
+								<col style="width:190px">
+								<col style="width:auto">
+								<col style="width:190px">
+								<col style="width:auto">
+							</colgroup>
+							<tbody>
+								<tr>
+									<th>고객명(구분)</th>
+									<td>김사랑(개인사업자)</td>
+									<th>휴대전화번호</th>
+									<td>010-1234-5678</td>
+									<th>신용정보조회 동의여부</th>
+									<td>N</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<div class="tbl_wrap toggle_part">
+						<div class="tbl_top">
+							<h4 class="tit_caption">차량정보</h4>
+						</div>
+						<table class="tbl_write2">
+							<colgroup>
+								<col style="width:150px">
+								<col style="width:150px">
+								<col style="width:auto">
+								<col style="width:150px">
+								<col style="width:150px">
+								<col style="width:auto">
+							</colgroup>
+							<tbody>
+								<!-- <tr>
+									<th>차량정보</th>
+									<td colspan="3">
+										<div class="toggle_part detail_car">
+											<ul class="list_txt_bul ty2 case2">
+												<li>차량명 : 2018 페라리 포르토피노 3.9 가솔린</li>
+												<li>판매처 : 페라리파이낸스-청담</li>
+												<li>차량가 : 280,000,000 원</li>
+												<li>옵션/색상설정가격 : - 원</li>
+												<li>할인가격 : - 원</li>
+												<li>합계(할인 미반영) : <strong>280,000,000</strong> 원</li>
+												<li class="part_hide">할인가격 : 1,000,000 원</li>
+												<li class="part_hide">판매처 지점 : 페라리파이낸스-청담</li>
+												<li class="part_hide">등록지역 : 서울</li>
+												<li class="part_hide">취득세 : 5% / 200,000 원</li>
+												<li class="part_hide">등록세 : 5% / 200,000 원</li>
+												<li class="part_hide">통합취득세 : 400,000 원</li>
+												<li class="part_hide">공채 : 8% / 1,000,000 원</li>
+												<li class="part_hide">부대비용 : 0 원</li>
+												<li class="part_hide">세금계산서 : 610,000,000 원</li>
+												<li class="part_hide">총 취득원가 : 610,000,000 원</li>
+											</ul>
+											<a href="#none" class="btn_toggle open">차량 상세정보</a>
+										</div>
+									</td>
+								</tr> -->
+								<tr>
+									<th colspan="2">차종</th>
+									<td colspan="4">현대 더 뉴 아반떼 AD Sartstrea G1.6 프리미엄</td>
+								</tr>
+								<tr>
+									<th colspan="2">출고구분</th>
+									<td>특판</td>
+									<th colspan="2">차량 판매가</th>
+									<td>23,340,000 원</td>
+								</tr>
+								<tr>
+									<th colspan="2">옵션</th>
+									<td>청소도구</td>
+									<th rowspan="3">세부 정보</th>
+									<th>기본 가격</th>
+									<td>23,340,000 원</td>
+								</tr>
+								<tr>
+									<th rowspan="2">색상정보</th>
+									<th>외장 색상</th>
+									<td>팬텀 블랙</td>
+									<th>옵션가격</th>
+									<td>23,340,000 원</td>
+								</tr>
+								<tr>
+									<th>내장 색상</th>
+									<td>브라운</td>
+									<th>할인가격</th>
+									<td>23,340,000 원</td>
+								</tr>
+								<tr class="part_hide">
+									<th colspan="2">탁송방식</th>
+									<td></td>
+									<th colspan="2">탁송료</th>
+									<td>23,340,000 원</td>
+								</tr>
+								<tr class="part_hide">
+									<th colspan="2">출하장</th>
+									<td></td>
+									<th colspan="2">배송지</th>
+									<td></td>
+								</tr>
+								<tr class="part_hide">
+									<th rowspan="2">용품정보</th>
+									<th>측후면 썬팅</th>
+									<td></td>
+									<th colspan="2">전면썬팅</th>
+									<td></td>
+								</tr>
+								<tr class="part_hide">
+									<th>블랙박스</th>
+									<td></td>
+									<th colspan="2">기타용품</th>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+						<div class="tbl_btm">
+							<div class="btn_wrap">
+								<button class="btn_toggle close">차량 상세정보</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="estimate_detail_con">
+					<div class="article_detail">
+						<div class="group_top">
+							<strong class="tit">견적서 01</strong>
+							<a href="#none" class="btn btn_col1 ty1">견적확정</a>
+						</div>
+						<div class="group_con">
+							<table class="tbl_write2">
+								<colgroup>
+									<col style="width:80px">
+									<col style="width:80px">
+									<col style="width:32%">
+									<col style="width:auto">
+								</colgroup>
+								<tfoot>
+									<tr>
+										<th colspan="2">월납입료</th>
+										<td colspan="2" class="txt_r"><strong class="col1">4,000,000 원</strong></td>
+									</tr>
+								</tfoot>
+								<tbody>
+									<tr>
+										<th colspan="2">계약기간</th>
+										<td colspan="2" class="txt_c">48개월</td>
+									</tr>
+									<tr>
+										<th colspan="2">선수금</th>
+										<td class="txt_r">선수비율금액 10%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">신청금</th>
+										<td colspan="2" class="txt_r">350,000,000 원</td>
+									</tr>
+									<tr>
+										<th>유예금 기준</th>
+										<th>차량가</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">판매사 이손금</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">수수료(영업사원)</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th rowspan="6">수수료 정보</th>
+										<th>AG 수수료</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">400,000 원</td>
+									</tr>
+									<tr>
+										<th>판매처 <br>수수료 1</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">600,000 원</td>
+									</tr>
+									<tr>
+										<th>지정자 <br>수수료 1</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">600,000 원</td>
+									</tr>
+									<tr>
+										<th rowspan="2">IRR</th>
+										<td class="txt_r">기준 IRR [30.5 %]</td>
+										<td class="txt_r">30.5%</td>
+									</tr>
+									<tr>
+										<td colspan="2"></td>
+									</tr>
+									<tr>
+										<th>적용 TR</th>
+										<td colspan="2" class="txt_r">1.25 %</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+					<div class="article_detail">
+						<div class="group_top">
+							<strong class="tit">견적서 02</strong>
+							<a href="#none" class="btn btn_col1 ty1 disabled">견적확정</a>
+						</div>
+						<div class="group_con">
+							<table class="tbl_write2">
+								<colgroup>
+									<col style="width:80px">
+									<col style="width:80px">
+									<col style="width:32%">
+									<col style="width:auto">
+								</colgroup>
+								<tfoot>
+									<tr>
+										<th colspan="2">월납입료</th>
+										<td colspan="2" class="txt_r"><strong class="col1">4,000,000 원</strong></td>
+									</tr>
+								</tfoot>
+								<tbody>
+									<tr>
+										<th colspan="2">계약기간</th>
+										<td colspan="2" class="txt_c">48개월</td>
+									</tr>
+									<tr>
+										<th colspan="2">선수금</th>
+										<td class="txt_r">선수비율금액 10%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">신청금</th>
+										<td colspan="2" class="txt_r">350,000,000 원</td>
+									</tr>
+									<tr>
+										<th>유예금 기준</th>
+										<th>차량가</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">판매사 이손금</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">수수료(영업사원)</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th rowspan="6">수수료 정보</th>
+										<th>AG 수수료</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">400,000 원</td>
+									</tr>
+									<tr>
+										<th>판매처 <br>수수료 1</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">600,000 원</td>
+									</tr>
+									<tr>
+										<th>지정자 <br>수수료 1</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">600,000 원</td>
+									</tr>
+									<tr>
+										<th rowspan="2">IRR</th>
+										<td class="txt_r">기준 IRR [30.5 %]</td>
+										<td class="txt_r">30.5%</td>
+									</tr>
+									<tr>
+										<td colspan="2" class="txt_c"><strong class="txt_notice bul">매니저의 승인이 필요합니다.</strong></td>
+									</tr>
+									<tr>
+										<th>적용 TR</th>
+										<td colspan="2" class="txt_r">1.25 %</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+					<div class="article_detail">
+						<div class="group_top">
+							<em class="remark es_fin">확정</em><strong class="tit">견적서 01</strong>
+							<a href="#none" class="btn btn_col1 ty1">확정취소</a>
+						</div>
+						<div class="group_con">
+							<table class="tbl_write2">
+								<colgroup>
+									<col style="width:80px">
+									<col style="width:80px">
+									<col style="width:32%">
+									<col style="width:auto">
+								</colgroup>
+								<tfoot>
+									<tr>
+										<th colspan="2">월납입료</th>
+										<td colspan="2" class="txt_r"><strong class="col1">4,000,000 원</strong></td>
+									</tr>
+								</tfoot>
+								<tbody>
+									<tr>
+										<th colspan="2">계약기간</th>
+										<td colspan="2" class="txt_c">48개월</td>
+									</tr>
+									<tr>
+										<th colspan="2">선수금</th>
+										<td class="txt_r">선수비율금액 10%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">신청금</th>
+										<td colspan="2" class="txt_r">350,000,000 원</td>
+									</tr>
+									<tr>
+										<th>유예금 기준</th>
+										<th>차량가</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">판매사 이손금</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th colspan="2">수수료(영업사원)</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">1,000,000 원</td>
+									</tr>
+									<tr>
+										<th rowspan="6">수수료 정보</th>
+										<th>AG 수수료</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">400,000 원</td>
+									</tr>
+									<tr>
+										<th>판매처 <br>수수료 1</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">600,000 원</td>
+									</tr>
+									<tr>
+										<th>지정자 <br>수수료 1</th>
+										<td class="txt_r">5%</td>
+										<td class="txt_r">600,000 원</td>
+									</tr>
+									<tr>
+										<th rowspan="2">IRR</th>
+										<td class="txt_r">기준 IRR [30.5 %]</td>
+										<td class="txt_r">30.5%</td>
+									</tr>
+									<tr>
+										<td colspan="2"></td>
+									</tr>
+									<tr>
+										<th>적용 TR</th>
+										<td colspan="2" class="txt_r">1.25 %</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+
+				<div class="estimate_detail_btm">
+					<div class="bx_memo">
+						<textarea placeholder="텍스트를 입력해주세요."></textarea>
+						<a href="#none" class="btn_col4 ty2 btn">메모 저장</a>
+					</div>
+					
+				</div>
+
+				<div class="tbl_wrap">
+					<div class="tbl_con scroll bx_memo">
+						<table class="tbl_write2">
+							<colgroup>
+								<col style="width:140px">
+								<col style="width:auto">
+							</colgroup>
+							<tbody>
+								<tr>
+									<th>2020-05-22</th>
+									<td>메모내용이 보여집니다.</td>
+								</tr>
+								<tr>
+									<th>2020-05-22</th>
+									<td>메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다. 메모내용이 보여집니다.</td>
+								</tr>
+								<tr>
+									<th>2020-05-22</th>
+									<td>메모내용이 보여집니다.</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+					<div class="tbl_btm">
+						<div class="btn_wrap">
+							<a href="#none" class="btn_col1 ty4">견적목록 보기</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- 하단고정영역 -->
+			<div class="section_btm_fixed">
+				<div class="comn_btm_wrap">
+					<div class="inner">
+						<div class="group_lft">
+							<ul class="state_info">
+								<li>신차 [202002201236] <span class="txt_fav"><i>♥</i> 찜한견적</span> <span class="txt_fav active"><i>♥</i> 찜한견적</span> <a href="#none" class="btn_txt_down">견적서 다운로드</a></li>
+								<li>수입차할부</li>
+								<li>수입차할부(개인)</li>
+								<li>임시저장</li>
+								<li>2020.02.21</li>
+							</ul>
+						</div>
+
+						<div class="group_rgt">
+							<a href="#none" class="btn_col3 ty4 trans">견적서 삭제</a>
+							<a href="#none" class="btn_col3 ty4 trans">견적서 수정</a>
+							<a href="#none" class="btn_col4 ty4 bold">견적서 저장</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- //하단고정영역 -->
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+</body>
+</html>

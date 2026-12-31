@@ -1,0 +1,6 @@
+@charset "utf-8";
+/* version1.9 / 2018-05-30 */
+
+div.placeholder { z-index: 10; position: absolute; top: 0; left: 10px; line-height: 30px; color: #919191; font-size: 13px; }
+div.eb_input input { padding: 0 10px; }
+div.login_area div.login_eb_input input { padding: 0; }

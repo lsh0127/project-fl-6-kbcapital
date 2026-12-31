@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/mobile/css/import.css">
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/swiper_custom.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<h1 class="tit1">견적산출</h1>
+		<h2 class="tit2">렌트</h2>
+		<a href="#none" class="btn_home">홈</a>
+		<a href="#none" class="btn_back">뒤로</a>
+	</div>
+	<!-- //header -->
+
+	<div class="container">
+		<div class="contents">
+			본문내용
+		</div>
+	</div>
+
+	<!-- layer_wrap -->
+	<!-- ==============================
+		활성 : .layer_wrap.active
+	============================== -->
+	<div class="layer_wrap active">
+		<div class="layer_header">
+			<h1 class="tit1">차량검색</h1>
+			<h2 class="tit2">렌트</h2>
+			<a href="#none" class="btn_close">닫기</a>
+		</div>
+		<div class="layer_container">
+			<div class="layer_contents">
+				<!-- tab_wrap -->
+				<div class="tab_wrap outer">
+					<div class="tab_tit">
+						<ul>
+							<li><a href="#none" class=""><span>키워드 검색</span></a></li>
+							<li><a href="#none" class="active"><span>브랜드 검색</span></a></li>
+						</ul>
+						<span class="bar"></span>
+					</div>
+
+					<div class="tab_con_wrap">
+						<!-- tab_con : 브랜드검색 -->
+						<div class="tab_con active">
+							<div class="section bg">
+								<div class="toggle_wrap ty1 active">
+									<div class="toggle_top">
+										<div class="bx_tit">
+											<strong>선호브랜드</strong>
+											<span>등록순</span>
+											<span class="colr">4/8</span>
+										</div>
+										<div class="bx_side">
+											<span class="btn"><a href="#none" class="btn_col1 rnd ty1">설정</a></span>
+											<span class="btn side"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+										</div>
+									</div>
+									<div class="toggle_con non_pad">
+										<div class="swiper-container list_brand3 listBrandFav">
+											<ul class="swiper-wrapper">
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_101 active">현대</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_189 off">제네시스</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_102 add">기아</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_115 del">재규어</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_116">랜드로버</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_108">벤츠</a></li>
+											</ul>
+											<div class="swiper-pagination"></div>
+										</div>
+
+										<script>
+											var brandFavLen = $('.listBrandFav').find('.swiper-slide').length;
+											var swiper = new Swiper('.listBrandFav', {
+												loop: false,
+												loopFillGroupWithBlank: true,
+												observer: true,
+												observeParents: true,
+												observeSlideChildren: true,
+												breakpoints: {
+													// when window width is >= 320px
+													320: {
+														slidesPerGroup: 3, 
+														slidesPerView: 3,
+														allowTouchMove: brandFavLen > 3 ? true: false,
+														centerInsufficientSlides: true,
+														pagination: {
+															el:  brandFavLen > 3 ? '.swiper-pagination': false,
+															clickable: true,
+														},
+													},
+													// when window width is >= 375px
+													375: {
+														slidesPerGroup: 4, 
+														slidesPerView: 4,
+														allowTouchMove: brandFavLen > 3 ? true: false,
+														centerInsufficientSlides: true,
+														pagination: {
+															el: brandFavLen > 4 ? '.swiper-pagination': false,
+															clickable: true,
+														},
+													}
+												},
+											});
+										</script>
+										<p class="txt_nodata">선호브랜드를 자유롭게 설정하여 <br>편리하게 이용해보세요</p>
+									</div>
+								</div>
+
+								<div class="toggle_wrap ty1 active">
+									<div class="toggle_top">
+										<div class="bx_tit">
+											<strong>국산차</strong>
+											<span>인기순</span>
+										</div>
+										<div class="bx_side">
+											<span class="btn"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+										</div>
+									</div>
+									<div class="toggle_con non_pad">
+										<div class="swiper-container list_brand3 listBrandHome">
+											<ul class="swiper-wrapper">
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_101">현대</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_189">제네시스</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_102">기아</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_103">한국GM</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_105">르노삼성</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_104">쌍용</a></li>
+											</ul>
+											<div class="swiper-pagination"></div>
+										</div>
+
+										<script>
+											var brandHomeLen = $('.listBrandHome').find('.swiper-slide').length;
+											var swiper = new Swiper('.listBrandHome', {
+												loop: false,
+												loopFillGroupWithBlank: true,
+												observer: true,
+												observeParents: true,
+												observeSlideChildren: true,
+												breakpoints: {
+													// when window width is >= 320px
+													320: {
+														slidesPerGroup: 3, 
+														slidesPerView: 3,
+														allowTouchMove: brandHomeLen > 3 ? true: false,
+														centerInsufficientSlides: true,
+														pagination: {
+															el:  brandHomeLen > 3 ? '.swiper-pagination': false,
+															clickable: true,
+														},
+													},
+													// when window width is >= 375px
+													375: {
+														slidesPerGroup: 4, 
+														slidesPerView: 4,
+														allowTouchMove: brandHomeLen > 4 ? true: false,
+														centerInsufficientSlides: true,
+														pagination: {
+															el: brandHomeLen > 4 ? '.swiper-pagination': false,
+															clickable: true,
+														},
+													}
+												},
+											});
+										</script>
+									</div>
+								</div>
+
+								<div class="toggle_wrap ty1 active">
+									<div class="toggle_top">
+										<div class="bx_tit">
+											<strong>수입차</strong>
+											<span>이름순</span>
+										</div>
+										<div class="bx_side">
+											<span class="btn"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+										</div>
+									</div>
+									<div class="toggle_con non_pad">
+										<div class="swiper-container list_brand3 listBrandAway">
+											<ul class="swiper-wrapper">
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_115 active">재규어</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_116 off">랜드로버</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_108 add">벤츠</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_107 del">BMW</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_109">아우디</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_112">폭스바겐</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_123">혼다</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_124">도요타</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_133">렉서스</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_114">포르쉐</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_146">캐딜락</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_170">지프</a></li>
+
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_110">푸조</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_111">사브</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_113">피아트</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_117">볼보</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_118">시트로엥</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_119">롤스로이스</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_121">크라이슬러</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_122">포드</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_125">미쓰비시</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_126">마쯔다</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_127">이스즈</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_128">닛산</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_129">다이하쓰</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_131">란치아</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_132">람보르기니</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_134">로버</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_135">로터스</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_136">링컨</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_137">마세라티</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_138">벤틀리</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_139">뷰익</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_140">스바루</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_141">스즈끼</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_142">쉐보레</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_143">알파로메오</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_144">오펠</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_145">올즈모빌</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_147">팬더</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_148">페라리</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_149">폰티악</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_150">허머</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_151">르노</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_152">GMC</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_153">인피니티</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_154">만</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_155">머큐리</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_156">애스턴마틴</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_160">미니</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_161">마이바흐</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_162">미쯔오카</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_163">부가티</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_164">사이언</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_165">새턴</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_167">어큐라</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_168">이베코</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_169">스카니아</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_171">코닉세그</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_172">파가니</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_173">맥라렌</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_174">스파이커</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_181">선롱버스</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_190">테슬라</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_191">동풍소콘</a></li>
+												<li class="swiper-slide"><a href="#none" class="ic_brand br_192">포톤</a></li>
+											</ul>
+											<div class="swiper-pagination"></div>
+										</div>
+
+										<script>
+											var brandAwayLen = $('.listBrandAway').find('.swiper-slide').length
+											var swiper = new Swiper('.listBrandAway', {
+												slidesPerColumnFill: 'row',
+												centerInsufficientSlides: true,
+
+												loop: false,
+												loopFillGroupWithBlank: true,
+												observer: true,
+												observeParents: true,
+												observeSlideChildren: true,
+												breakpoints: {
+													// when window width is >= 320px
+													320: {
+														slidesPerGroup: 3, 
+														slidesPerView: 3,
+														slidesPerColumn: 3,
+
+														allowTouchMove: brandAwayLen > 9 ? true: false,
+														pagination: {
+															el:  brandAwayLen > 9 ? '.swiper-pagination': false,
+															clickable: true,
+														},
+													},
+													// when window width is >= 375px
+													375: {
+														slidesPerGroup: 4, 
+														slidesPerView: 4,
+														slidesPerColumn: 3,
+
+														allowTouchMove: brandAwayLen > 12 ? true: false,
+														pagination: {
+															el: brandAwayLen > 12 ? '.swiper-pagination': false,
+															clickable: true,
+														},
+													}
+												},
+											});
+										</script>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!-- //tab_con : 브랜드검색 -->
+					</div>
+				</div>
+				<!-- //tab_wrap -->
+
+				<!-- section_btm_fixed -->
+				<div class="section_btm_fixed">
+					<div class="btn_wrap2 fixed">
+						<a href="#none" class="btn_col3 ty4">다음</a>
+					</div>
+				</div>
+				<!-- //section_btm_fixed -->
+			</div>
+		</div>
+	</div>
+	<!-- //layer_wrap -->
+</body>
+</html>

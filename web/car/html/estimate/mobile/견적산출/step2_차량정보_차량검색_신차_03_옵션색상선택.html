@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/mobile/css/import.css">
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/swiper_custom.js"></script>
+	<script src="../../../../../car/resource/estimate/mobile/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<h1 class="tit1">견적산출</h1>
+		<h2 class="tit2">렌트</h2>
+		<a href="#none" class="btn_home">홈</a>
+		<a href="#none" class="btn_back">뒤로</a>
+	</div>
+	<!-- //header -->
+
+	<div class="container">
+		<div class="contents">
+			본문내용
+		</div>
+	</div>
+
+	<!-- layer_wrap -->
+	<!-- ==============================
+		활성 : .layer_wrap.active
+	============================== -->
+	<div class="layer_wrap active">
+		<div class="layer_header">
+			<h1 class="tit1">차량검색</h1>
+			<h2 class="tit2">렌트</h2>
+			<a href="#none" class="btn_close">닫기</a>
+		</div>
+		<div class="layer_container">
+			<div class="layer_contents">
+				<div class="location_wrap">
+					<span>신차</span>
+					<span>렌트</span>
+					<a href="#none">기아</a>
+					<a href="#none">모든가격</a>
+					<a href="#none">모든가격</a>
+				</div>
+				<div class="section bg">
+					<div class="toggle_wrap ty1">
+						<div class="toggle_top">
+							<div class="bx_tit">
+								<a href="#none" class="inline">현대 2017 포터 현대 포터2 초장축 더블캡 내장탑차</a>
+								<span>2,497CC</span>
+							</div>
+							<div class="bx_side">
+								<span class="btn side"><a href="#none" class="btn_toggle disabled">토글열기</a></span>
+							</div>
+						</div>
+						<!-- 내용 없을때 ============================== -->
+						<div class="toggle_con non_pad">
+							<ul class="list_opt">
+								<li></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="section">
+					<div class="section_top">
+						<div class="bx_tit">
+							<h3 class="tit">차량가격 / 옵션 / 색상 선택</h3>
+						</div>
+					</div>
+
+					<div class="toggle_wrap ty2 active">
+						<div class="toggle_top">
+							<div class="bx_tit">
+								<strong>차량가격(원)</strong>
+							</div>
+							<div class="bx_side">
+								<span class="btn"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+							</div>
+						</div>
+						<div class="toggle_con">
+							<div class="field_wrap">
+								<div class="field">
+									<strong class="tit_legend">직접입력(차량가격)</strong>
+									<div class="group_row">
+										<span class="bx_chk">
+											<span class="chk"><input type="checkbox"></span>
+											<input type="text" id="inptxt002" class="inp_price" plasceholder="11,000,000" value="11,000,000" readonly >
+										</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="toggle_wrap ty2 active">
+						<div class="toggle_top">
+							<div class="bx_tit">
+								<strong>옵션 (원)</strong>
+							</div>
+							<div class="bx_side">
+								<span class="btn"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+							</div>
+						</div>
+						<div class="toggle_con">
+							<div class="article">
+								<table class="tbl_list">
+									<colgroup>
+										<col style="width: 40px">
+										<col style="width: auto">
+										<col style="width: 35%">
+									</colgroup>
+									<thead>
+										<tr>
+											<th><input type="checkbox"></th>
+											<th>옵션명</th>
+											<th>가격</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td><input type="checkbox"></td>
+											<td class="txt_l">기본옵션</td>
+											<td class="txt_r">500,000</td>
+										</tr>
+										<tr>
+											<td><input type="checkbox"></td>
+											<td class="txt_l">컴포트</td>
+											<td class="txt_r">500,000</td>
+										</tr>
+										<tr>
+											<td><input type="checkbox"></td>
+											<td class="txt_l">스타일</td>
+											<td class="txt_r">500,000</td>
+										</tr>
+										<tr>
+											<td><input type="checkbox"></td>
+											<td class="txt_l">HUD팩</td>
+											<td class="txt_r">500,000</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+							<div class="field_wrap">
+								<div class="field">
+									<strong class="tit_legend">직접입력(옵션합계가격)</strong>
+									<div class="group_row">
+										<span class="bx_chk">
+											<span class="chk"><input type="checkbox"></span>
+											<input type="text" class="txt_r" disabled placeholder="가격 입력">
+										</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="toggle_wrap ty2 active">
+						<div class="toggle_top">
+							<div class="bx_tit">
+								<strong>외장색상 / 추가금액 (원)</strong>
+							</div>
+							<div class="bx_side">
+								<span class="btn"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+							</div>
+						</div>
+						<div class="toggle_con">
+							<div class="field_wrap">
+								<div class="field">
+									<div class="group_row">
+										<ul class="list_tog_btn ty2 case2">
+											<li><a href="#none" class="active">플라티늄 그라파이트</a></li>
+											<li><a href="#none">스노우 화이트 펄<br>(80,000)</a></li>
+											<li><a href="#none">오로라 블랙 펄</a></li>
+											<li><a href="#none">실키 실버</a></li>
+											<li><a href="#none">플라티늄 그라파이트</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="toggle_wrap ty2 active">
+						<div class="toggle_top">
+							<div class="bx_tit">
+								<strong>내장색상</strong>
+							</div>
+							<div class="bx_side">
+								<span class="btn"><a href="#none" class="btn_toggle close">토글닫기</a></span>
+							</div>
+						</div>
+						<div class="toggle_con">
+							<div class="field_wrap">
+								<div class="field">
+									<div class="group_row">
+										<ul class="list_tog_btn ty2 case2">
+											<li><a href="#none" class="active">블랙</a></li>
+											<li><a href="#none">브라운</a></li>
+											<li><a href="#none">블랙/레드</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+							<div class="field_wrap">
+								<div class="field">
+									<strong class="tit_legend">내장색상 직접 입력</strong>
+									<div class="group_row">
+										<span class="bx_chk">
+											<span class="chk"><input type="checkbox"></span>
+											<input type="text" disabled placeholder="색상 입력">
+										</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- section_btm_fixed -->
+				<div class="section_btm_fixed flexible">
+					<a href="#none" class="btn_toggle">닫기</a>
+					<div class="option_wrap ty2">
+						<div class="price_list">
+							<dl>
+								<dt>판매가격</dt>
+								<dd>10,000,000 원</dd>
+							</dl>
+							<dl>
+								<dt>과세표준</dt>
+								<dd>10,000,000 원</dd>
+							</dl>
+							<dl>
+								<dt>총합취득세</dt>
+								<dd>0 원</dd>
+							</dl>
+							<dl>
+								<dt>공채</dt>
+								<dd>0 원</dd>
+							</dl>
+							<dl>
+								<dt>부대비용</dt>
+								<dd>0 원</dd>
+							</dl>
+						</div>
+						<dl class="total">
+							<dt>총 취득원가</dt>
+							<dd><strong>284,200,000</strong> 원</dd>
+						</dl>
+					</div>
+					<div class="btn_wrap2">
+						<a href="#none" class="btn_col3 ty4">다음</a>
+					</div>
+				</div>
+				<!-- //section_btm_fixed -->
+			</div>
+		</div>
+	</div>
+	<!-- //layer_wrap -->
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<a href="#none" onclick="openPopup(taxBillUnissuedNotice);">popup open</a>
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+
+	<!-- popup -->
+	<div id="taxBillUnissuedNotice" class="layer_wrap case2">
+		<div class="pop_header">
+			<h2 class="tit">세금계산서 미발행 안내</h2>
+			<a href="#none" class="btn_close btnClosePop">닫기</a>
+		</div>
+		<div class="pop_content">
+			<div class="bx_alert">
+				<p class="txt">다음 사항을 확인/체크한 후 진행해주세요.</p>
+				<div class="chk_list_bx">
+					<label class=""><input type="checkbox">본 차량이 <strong>판매자의 과세사업과 무관</strong>하고 개인적인 용도로만 <br>사용된 차량임을 확인하였음.</label>
+					<label class=""><input type="checkbox">세금계산서 미발행시 <strong>판매자로부터 사실확인서를 징구</strong> <br>받아야하며, 미징구시 불이익을 받을 수 있음.</label>
+				</div>
+			</div>
+		</div>
+		<div class="pop_footer">
+			<div class="btn_cen_wrap">
+				<!-- 선택시 .disabled 제거 -->
+				<a href="#none" class="btn_col5 ty4">취소</a>
+				<a href="#none" class="btn_col4 ty4 disabled">미발행</a>
+			</div>
+		</div>
+	</div>
+	<!-- //popup -->
+</body>
+</html>

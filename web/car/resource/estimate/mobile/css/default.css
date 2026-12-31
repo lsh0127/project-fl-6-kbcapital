@@ -1,0 +1,166 @@
+@charset 'utf-8';
+
+@font-face {/*KB금융 본문체 Light*/
+	font-family:'KBFGTextL';
+	font-style:normal;
+	font-weight:normal;
+	src:url('../../../fonts/KBFGTextL.eot');
+	src:local('※'), url('../../../fonts/KBFGTextL.eot?#iefix') format('embedded-opentype'), url('../../../fonts/KBFGTextL.woff') format('woff')
+}
+
+@font-face {/*KB금융 본문체 Medium*/
+	font-family:'KBFGTextM';
+	font-style:normal;
+	font-weight:normal;
+	src:url('../../../fonts/KBFGTextM.eot');
+	src:local('※'), url('../../../fonts/KBFGTextM.eot?#iefix') format('embedded-opentype'), url('../../../fonts/KBFGTextM.woff') format('woff')
+}
+
+@font-face {/*KB금융 본문체 B*/
+	font-family:'KBFGTextB';
+	font-style:normal;
+	font-weight:normal;
+	src:url('../../../fonts/KBFGTextB.eot');
+	src:local('※'), url('../../../fonts/KBFGTextB.eot?#iefix') format('embedded-opentype'), url('../../../fonts/KBFGTextB.woff') format('woff')
+}
+
+html {font-size:14px;}
+body {letter-spacing:-0.03em; -webkit-touch-callout:none; -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:none; text-size-adjust:none; -webkit-overflow-scrolling:touch;}
+body, h1, h2, h3, h4, h5, h6, iframe, fieldset, ul, ol, dl, dt, dd, p, input, button, figure {margin:0; padding:0;}
+body, input, button, select, textarea {font-family:'KBFGTextM', 'dotum', 'sans-serif'; color:#333; line-height:1.1;}
+h1, h2, h3, h4, h5, h6, input, button, select, textarea {font-size:1.000rem;}
+h1, h2, h3, h4, h5, h6 {font-weight:normal;}
+iframe {width:100%; border:none;}
+fieldset {border:none;}
+table {table-layout:fixed; border-collapse:collapse; border-spacing:0; width:100%; border:0;}
+ul, ol {list-style:none;}
+legend, caption, hr {overflow:hidden; position:absolute; width:1px; height:1px; clip:rect(1px, 1px, 1px, 1px);}
+img {width:auto; max-width:100%; border:0; vertical-align:top;}
+address, caption, em, strong, th {font-style:normal; font-weight:normal;}
+a, span, strong, em {display:inline-block;}
+a {color:#333; text-decoration:none; text-underline-position:under;}
+a:link,
+a:visited,
+a:active,
+a:hover {color:inherit;}
+:focus {outline:none;}
+
+/*form*/
+input, button, select {appearance:none; -moz-appearance:none; -ms-appearance:none; -webkit-appearance:none; box-sizing:border-box; vertical-align:middle;}
+input::-ms-clear {display:none;}
+
+input[type='text'],
+input[type='password'],
+input[type='number'],
+input[type='tel'],
+input[type='date'] {height:42px; padding:0 10px; border:1px solid #DDD; color:#333; font-size:1.143rem;}
+
+input[type='text']:read-only,
+input[type='password']:read-only,
+input[type='number']:read-only,
+input[type='tel']:read-only,
+input[type='date']:read-only {color:#999 !important; background-color:#f6f6f6 !important;}
+
+input[type='text']:disabled,
+input[type='password']:disabled,
+input[type='number']:disabled,
+input[type='tel']:disabled,
+input[type='date']:disabled {color:#999 !important; background-color:#f6f6f6 !important;}
+
+/* Removes the clear button from date inputs */
+input[type='date']::-webkit-clear-button {display:none;}
+/* Removes the spin button */
+input[type='date']::-webkit-inner-spin-button {display:none;}
+/* Always display the drop down caret */
+input[type='date']::-webkit-calendar-picker-indicator {color:#2c3e50;}
+/* A few custom styles for date inputs */
+input[type='date'] {display:inline-block !important; visibility:visible !important;}
+input[type='date']:focus {box-shadow:none; -webkit-box-shadow:none; -moz-box-shadow:none;}
+
+::placeholder {color:#999;}
+
+input[type='button'],
+input[type='submit'],
+button {height:42px; padding:0 5px; border:1px solid #DDD; cursor:pointer; background-color:#fff;}
+
+button > * {position:relative;} /* 클릭시 문자 흔들림 방지(ie) */
+::-webkit-file- -button {cursor:pointer;}
+
+select {height:42px; padding:0 30px 0 10px; border:1px solid #DDD; font-size:1.143rem; background:#FFF url('../images/common/form_selectbox.png') no-repeat center right 10px; background-size:10px 5px;}
+select:hover, 
+select:active {/* background-image:url('../images/common/form_slct_up.svg'); */}
+select::-ms-expand {display:none;}
+select:disabled{color:#999 !important; background-color:#f6f6f6 !important;}
+select.rnd {padding:0 30px 0 10px; border-radius:6px; border-color:#c0c0c0; background:#FFF url('../images/common/form_selectbox2.png') no-repeat center right 11px; background-size:16px auto;}
+
+textarea {resize:none; width:100%; height:111px; line-height:1.5; box-sizing:border-box; padding:14px 16px; border:1px solid #DDD; font-size:1.000rem;}
+textarea:disabled{color:#999 !important; background-color:#f6f6f6 !important;}
+
+input[type='radio'] {width:24px; height:24px; border:1px solid #EEE; border-radius:50%; background:#FFF;}
+input[type='radio']:checked {border-color:#EEE; background:#FFF url('../images/common/form_rdo_on.png') no-repeat center center; background-size:12px 12px;}
+input[type='radio']:disabled {border-color:#DDD; background:#ededed;}
+input[type='radio']:disabled:checked {border-color:#DDD; background:#fff url('../images/common/form_rdo_off.png') no-repeat center center; background-size:12px 12px;}
+
+input[type='checkbox'] {width:21px; height:21px; border:1px solid #EEE; background:#FFF;}
+input[type='checkbox']:checked {border-color:#ffc000; background:#ffba00 url('../images/common/form_chk_on.png') no-repeat center center; background-size:16px 13px;}
+input[type='checkbox']:disabled {border-color:#DDD; background:#DDD;}
+input[type='checkbox']:disabled:checked {border-color:#DDD; background:#DDD url('../images/common/form_chk_on.png') no-repeat center center; background-size:16px 13px;}
+input[type='checkbox'].ty2 {width:25px; height:25px; border-radius:12.5px; border-color:#e6e6e6; background-image:url('../images/common/form_chk2_off.png'); background-repeat:no-repeat; background-position:center center; background-size:12px auto;}
+input[type='checkbox'].ty2:checked {background-image:url('../images/common/form_chk2_on.png'); background-size:12px auto;}
+.chk_list_wrap input[type='checkbox'].ty2,
+.chk_list_wrap input[type='checkbox'].ty2:checked {background-color:transparent; border:0;}
+
+input.rnd {border-radius:6px; border-color:#c0c0c0;}
+
+label input[type='radio'] {margin-right:5px; vertical-align:-7px;}
+label input[type='checkbox'] {margin-right:5px; vertical-align:-5px;}
+label input.ty2[type='checkbox'] {margin-right:8px; vertical-align:-7px;}
+
+input[type=range] {width:100%; height:4px; margin:11px 0; box-sizing:border-box; border-radius:10px; cursor:pointer; transition:background 450ms ease-in; background:#DDD;}
+input[type=range]:focus {outline:none;}
+input[type=range]::-webkit-slider-thumb {appearance:none; -webkit-appearance:none; -moz-appearance:none; width:25px; height:25px; box-sizing:border-box; border:2px solid #DDD; border-radius:50%; cursor:pointer; background:#FFF;}
+
+/* font-size:14px 기준 rem 단위 */
+.font10 {font-size:0.714rem}	/* 10px */
+.font11 {font-size:0.786rem}	/* 11px */
+.font12 {font-size:0.857rem}	/* 12px */
+.font13 {font-size:0.929rem}	/* 13px */
+.font14 {font-size:1.000rem}	/* 14px */
+.font15 {font-size:1.071rem}	/* 15px */
+.font16 {font-size:1.143rem}	/* 16px */
+.font17 {font-size:1.214rem}	/* 17px */
+.font18 {font-size:1.286rem}	/* 18px */
+.font19 {font-size:1.357rem}	/* 19px */
+.font20 {font-size:1.429rem}	/* 20px */
+.font21 {font-size:1.500rem}	/* 21px */
+.font22 {font-size:1.571rem}	/* 22px */
+.font23 {font-size:1.643rem}	/* 23px */
+.font24 {font-size:1.714rem}	/* 24px */
+.font26 {font-size:1.857rem}	/* 26px */
+.font28 {font-size:2.000rem}	/* 28px */
+
+input.inp_price {}
+input.inp_price:disabled,
+input.inp_price:read-only {text-align:right;}
+input.inp_price:disabled::placeholder,
+input.inp_price:read-only::placeholder {text-align:left;}
+
+input.inp_col1 {color:#ff1e00;}
+
+/* 정렬 */
+.txt_l {text-align:left !important;}
+.txt_r {text-align:right !important;}
+.txt_c {text-align:center !important;}
+.fl_l {float:left !important;}
+.fl_r {float:right !important;}
+.cl_b {clear:both !important;}
+.ver_t {vertical-align:top !important;}
+.ver_m {vertical-align:middle !important;}
+
+.ellipsis {display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis}
+.hidden {overflow:hidden; position:absolute !important; width:1px !important; height:1px !important; clip:rect(1px, 1px, 1px, 1px);}
+.blind {display:none !important;}
+
+select.w_full, 
+input.w_full {width:100%;}
+.scroll_fix {width:100%; overflow:hidden; position:fixed; top:0; bottom:0;}

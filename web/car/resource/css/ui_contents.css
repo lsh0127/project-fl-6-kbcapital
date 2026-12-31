@@ -1,0 +1,148 @@
+@charset "utf-8";
+/* version1.9 / 2018-05-30 */
+
+/******************************************************
+    메인 (추가요소)
+******************************************************/
+
+
+/******************************************************
+    에러
+******************************************************/
+div.error_wrap { width: 100%; text-align: center; font-family: 'KBFGText'; }
+div.error_wrap .error_img { padding: 0 0 30px 0}
+div.error_wrap .error_title { padding: 0 0 25px 0;  font-weight: bold; font-size: 30px; color: #000000; }
+div.error_wrap .error_title_sub { padding: 0 0 30px; font-size: 18px; color: #323232; }
+div.error_wrap .error_msg { padding: 0 0 30px 0; font-size: 14px; color: #a0a0a0; line-height: 140%}
+div.error_wrap .error_msg .black { color: #000000; }
+div.error_wrap .ie_upgrade { display: block; margin:0 auto; width: 250px; height: 47px; padding: 10px 0 0 55px; color: #ffffff; background: #353b47 url('../images/etc/ie_down.png') no-repeat 15px 8px; border-radius: 5px; box-sizing: border-box; text-align: left; }
+div.error_wrap .error_summary { padding: 10px 0 0 0; font-size: 11px; color: #a0a0a0; }
+div.error_wrap .error_guide_box { width: 590px; margin: 0 auto; padding: 30px; box-sizing: border-box; text-align: left; background: #f5f5f5; border-radius: 10px; }
+div.error_wrap .error_guide_box .error_guide_msg { font-size: 14px; color: #505050; }
+div.error_wrap .error_guide_box .error_guide_msg + .error_guide_msg { padding-top: 6px; }
+
+
+/******************************************************
+    로그인 (최초, 일반, 본인인증)
+******************************************************/
+/* 레이아웃 */
+div.login_wrap { width: 100%; min-width: 768px; background: #353b47; text-align: center; }
+div.login_wrap div.login_inner { width: 360px; margin: 0 auto; padding: 100px 0; }
+div.login_wrap div.login_inner div.login_area { color: #ffffff; }
+
+/* 헤더 */
+div.login_area div.login_header { font-family: 'KBFGText'; line-height: 1; color: #ffffff; }
+div.login_area div.login_header div.slogan {  font-size: 21px; font-weight: 100; }
+div.login_area div.login_header div.logo_img_wrap { margin-top: 10px; }
+div.login_area div.login_header div.login_greeting { margin-top: 30px; font-size: 18px; line-height: 24px; font-weight: 100;  }
+div.login_area div.login_header div.login_greeting span.careasy { font-weight: normal; }
+div.login_area div.login_header div.login_msg { margin-top: 20px; font-size: 14px; line-height: 16px; color: #c4c4c4; }
+
+/* 이용동의영역 */
+div.login_area div.msg_caution_wrap { margin-top: 20px; padding: 20px; box-sizing: border-box; background: #2d323c; border-radius: 5px;  }
+div.login_area div.msg_caution_wrap p.msg_caution { text-align: left; font-size: 11px; line-height: 14px; color: #c4c4c4; }
+div.login_area div.msg_caution_wrap div.login_checkbox_pack { margin-top: 10px; text-align: right; }
+
+/* 본인인증*/
+div.login_area div.login_certi div.login_eb_input { margin-top: 30px; }
+
+/* 로그인페이지 component */
+/* text */
+div.login_area  .login_msg_attention { margin-top:10px; font-size: 11px; color: #c4c4c4; text-align: left; }
+
+/* input */
+div.login_eb_input input::-ms-clear, div.login_eb_input input::-ms-reveal { display: none; }
+
+div.login_area div.login_input_pack { margin-top: 34px; }
+div.login_area div.login_eb_input + div.login_eb_input { margin-top: 20px; }
+div.login_area div.login_eb_input { position: relative; width: 100%; }
+div.login_area div.login_eb_input input { font-family: 'KBFGText'; width: 100%; height: 40px; padding: 0 30px 0 0; background: transparent; border: 0; border-bottom: 1px solid #707070; font-size: 16px; color: #ffffff; outline: 0; box-sizing: border-box; }
+div.login_area div.login_eb_input input:focus { border-bottom: 1px solid #ffffff; }
+div.login_area div.login_eb_input .login_remain_time { position: absolute; bottom: 10px; right: 0; font-size: 12px; color: #fcaf17; }
+div.login_area div.login_eb_input .login_remain_time + .btn_cleartext { right: 30px; }
+div.login_area .btn_cleartext { display: none; position: absolute; top: 10px; right: 0; width: 20px; height: 20px; background: url('../images/component/btn_cleartext.png') no-repeat center; background-size: 20px; cursor: pointer; text-indent: -300%;}
+
+
+/* chekckbox  */
+div.login_area div.login_checkbox_pack label { display: inline-block; min-height: 22px; padding: 4px 0 0 25px; background: url('../images/component/checkbox_lightgray.png') no-repeat left top; background-size: 22px; -webkit-box-sizing: border-box; box-sizing: border-box; vertical-align: top; font-size: 16px; cursor: pointer; }
+div.login_area div.login_checkbox_pack label.add_text { padding: 0 0 0 30px; line-height: 22px; font-size: 12px;}
+div.login_area div.login_checkbox_pack input.login_checkbox { position: absolute; top: 0; left: 0; width: 0; height: 0; border: 0; outline:0; opacity: 0; -webkit-appearance: none; appearance: none; }
+div.login_area div.login_checkbox_pack input.login_checkbox:checked + label { background: url('../images/component/checkbox_lightgray_checked.png') no-repeat left top; }
+div.login_area div.login_checkbox_pack input.login_checkbox:disabled, div.login_checkbox input:disabled + label { opacity: .5; filter: alpha(opacity=50); -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; }
+div.login_area div.login_checkbox_pack input.login_checkbox:focus + label { outline: 2px solid #9ecaed; }
+div.login_area div.login_checkbox_pack input.login_checkbox.black + label { background: url('../images/component/checkbox_black.png') no-repeat left top; background-size: 22px; }
+div.login_area div.login_checkbox_pack input.login_checkbox.black:checked + label { background: url('../images/component/checkbox_black_checked.png') no-repeat left top; background-size: 22px; }
+div.login_area div.login_checkbox_pack { position: relative; margin-top: 20px; text-align: left; }
+div.login_area div.login_checkbox_pack input.login_checkbox:focus + label { outline: 0; }
+
+/* button */
+div.login_area div.login_btn_box { margin-top: 30px; }
+div.login_area div.login_btn_box .eb_btn + .eb_btn { margin-left: 0; margin-top: 10px; }
+div.login_area div.login_btn_box .btn_confirm { font-family: 'KBFGText'; width: 100%; height: 50px; line-height: 52px; text-align: center; font-size: 18px; font-wegiht: normal; color: #353b47; background: #ffcc69; }
+div.login_area div.login_btn_box .btn_confirm.grayline { border: 1px solid #707070; background: transparent; color: #ffffff; font-weight: 100; }
+
+
+
+/******************************************************
+    비밀번호설정
+******************************************************/
+/* 레이아웃 */
+div.setpw_wrap { width: 320px; margin: 0 auto; }
+/* 간격 */
+div.setpw_wrap div.eb_input_group {  }
+div.setpw_wrap div.eb_msg_group { margin-top: 20px; }
+
+/* 안전성검사 */
+div.safe_grade_wrap { margin-top: 10px; font-size: 11px; }
+div.safe_grade_wrap span.safe_title { position: relative; padding-right: 6px; color: #707070; vertical-align: top; }
+div.safe_grade_wrap span.safe_title:after { content: ' '; display: inline-block; position: absolute; top: 0; right: 1px; width: 1px; height: 10px; line-height: 11px; background: #c4c4c4; }
+div.safe_grade_wrap div.level_wrap { display: inline-block; }
+div.safe_grade_wrap div.level_wrap .level_title{ color: #c4c4c4; vertical-align: middle; }
+div.safe_grade_wrap div.level_wrap div.level_grade { display: inline-block; font-size: 0; vertical-align: middle; margin: -3px 0 0 3px }
+div.safe_grade_wrap div.level_wrap div.level_grade > span { display: inline-block; width: 20px; height: 6px; border-radius: 3px; background: #c4c4c4; vertical-align: middle; }
+div.safe_grade_wrap div.level_wrap div.level_grade > span + span { margin-left: 4px; }
+/* .level1 낮음*/
+div.safe_grade_wrap div.level_wrap div.level1 .level_title { color: #f15f4c;  }
+div.safe_grade_wrap div.level_wrap div.level1 .level_grade span:first-child { background: #f15f4c; }
+/* .level2 적정 */
+div.safe_grade_wrap div.level_wrap div.level2 .level_title { color: #fcaf17;  }
+div.safe_grade_wrap div.level_wrap div.level2 .level_grade span:first-child { background: #fcaf17; }
+div.safe_grade_wrap div.level_wrap div.level2 .level_grade span:first-child + span{ background: #fcaf17; }
+/* .level3 안전 */
+div.safe_grade_wrap div.level_wrap div.level3 .level_title { color: #5ab4fa;  }
+div.safe_grade_wrap div.level_wrap div.level3 .level_grade span { background: #5ab4fa; }
+
+
+/******************************************************
+    이아이랩 메인
+******************************************************/
+/* 최근실적 영역*/
+div.current_record_wrap { display: table; width: 100%; margin-top: 10px; padding: 15px 0; border: solid 1px #e3e3e3; border-radius: 5px; box-shadow: 0 3px 0 0 #f7f7f7;}
+div.current_record_wrap > div { display: table-cell; box-sizing: border-box; }
+div.current_record_wrap > div.rank_gold dl.record_detail { background: url('../images/main/rank_gold.png') no-repeat top left; }
+div.current_record_wrap > div.rank_silver dl.record_detail { background: url('../images/main/rank_silver.png') no-repeat top left; }
+div.current_record_wrap > div.rank_bronze dl.record_detail { background: url('../images/main/rank_bronze.png') no-repeat top left; }
+div.current_record_wrap .record_title { padding: 0 30px; font-size: 12px; }
+div.current_record_wrap div.record_detail_wrap { padding: 15px 30px 0; border-left: solid 1px #ebebeb; }
+div.current_record_wrap > div:first-child div.record_detail_wrap { border-left: 0; }
+dl.record_detail { padding-left: 55px; font-size: 0;  }
+dl.record_detail dt,
+dl.record_detail dd { display: inline-block; width: 50%; padding-bottom: 8px; font-size: 11px; line-height: 1; }
+dl.record_detail dt { text-align: left; color: #3707070; }
+dl.record_detail dd { text-align: right; }
+
+
+/******************************************************
+    관리자
+******************************************************/
+/* 약관관리 - 신규등록 */
+div.file_area { margin: 20px 0; padding: 15px 11px; border: solid 1px #e3e3e3; border-radius: 2px; }
+div.editor_area { overflow: hidden; border: solid 1px #e3e3e3; border-radius: 2px; }
+
+/* 거래로그(요청,응답 영역) */ 
+.request_wrap .request_scroll_area { overflow-y: auto; height: 190px; padding: 10px; box-sizing: border-box; border: 1px solid #e0e0e0; border-radius: 5px; }
+
+/* 권한관리 - 지점,담당자 선택영역 */
+.manage_wrap .manage_scroll_area { overflow-y: auto; height: 480px; padding: 10px; box-sizing: border-box; border: 1px solid #e0e0e0; border-radius: 5px; }
+
+

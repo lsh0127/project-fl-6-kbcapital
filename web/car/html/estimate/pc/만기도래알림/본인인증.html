@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import2.css">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<div class="mobile_view_wrap">
+				<div class="mobile_contents">
+					<div class="certi_person_wrap">
+						<!-- 본인확인 시작 -->
+						<div class="certi_person_inner">
+							<div class="logo_wrap">
+								<img src="../../../../../car/resource/mobile/images/contents/certi_person_logo_kbcapital.png" class="logo_kb_capital" alt="KB 캐피탈 로고">
+							</div>
+							<div class="logo_txt">
+								<p>모바일 안내장</p>
+							</div>
+							<div class="certi_person_msg">
+								고객님의 생년월일<br>6자리를 입력하세요.
+							</div>
+							<div class="certi_person_msg_sub">
+								<p id="divMsg" class="not_match" style="display:none;" tabindex="-1">일치하지 않아요. (1/5)</p>
+							</div>
+		
+							<!-- 인증번호입력 -->
+							<!-- class guide 
+								 미입력 : class="input_certi"
+								 일치  : class="input_certi match"
+								 불일치 : class="input_certi not_match"
+							-->
+							<form id="detailForm" name="detailForm" method="post" role="form">
+								<div class="certi_password_wrap">
+									<input type="hidden" name="urlSeqno" id="urlSeqno" value="000000000853192">
+									<input type="hidden" name="wrkDvcd" id="wrkDvcd" value="41">
+	
+									<div class="input_certi">
+										<input type="password" name="idvdIdntNo" id="idvdIdntNo" maxlength="6" style="width:1px" data-tk-kbdtype="number" onfocus="mtk.onKeyboard(this);" onclick="mtk.onKeyboard(this);" title="생년월일 6자리 입력(가상키보드를 활성화하시려면 두번 탭하세요)">
+										<!----------------// [접근성] 181022 (대체 텍스트 제공) ---------------->
+										<label for="idvdIdntNo"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi02"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi03"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi04"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi05"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi06"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi06"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi06"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi06"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+									<div class="input_certi" onclick="mtk.onKeyboard(document.getElementById('idvdIdntNo'));">
+										<label for="certi06"><span class="hidden">미입력</span></label>
+										<button type="button" class="btn_keyboard" onclick="openVirtualKey()"><span class="hidden">가상 키패드 활성화</span></button><!-- [접근성] 181214 가상키패드 활성화 문구 주석해제 -->
+									</div>
+								</div>
+								<input type="hidden" id="transkeyUuid" name="transkeyUuid" value="b4f1ee7642872a179e905dbbb2cb848debace2c416c2171af1fd2a4b3c19631c"><input type="hidden" id="transkey_idvdIdntNo" name="transkey_idvdIdntNo" value=""><input type="hidden" id="transkey_HM_idvdIdntNo" name="transkey_HM_idvdIdntNo" value="">
+							</form>
+						</div>
+						<!-- 본인확인 끝 -->
+						
+						<!-- 본인확인 횟수 초과 시작 -->
+						<div id="divCertOver" class="certi_person_inner" style="display:none">
+							<div class="logo_wrap">
+								<img src="../../../../../car/resource/mobile/images/contents/certi_person_logo_kbcapital.png" class="logo_kb_capital" alt="KB 캐피탈 로고">
+							</div>
+							<div id="notiContentWrap" tabindex="-1">
+								<div class="certi_person_msg">
+									본인확인을 3회 이상<br>실패하였습니다.
+								</div>
+								<div class="certi_person_msg_sub">
+									<p>관리자에게 문의해 주십시오.</p>
+								</div>
+							</div>
+						</div>
+						<!-- 본인확인 횟수 초과 끝 -->
+					</div>
+				</div>
+				<div class="mobile_footer">
+					<div class="btn_wrap">
+						<a href="#none" class="btn_col4 ty5">다음</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+</body>
+</html>

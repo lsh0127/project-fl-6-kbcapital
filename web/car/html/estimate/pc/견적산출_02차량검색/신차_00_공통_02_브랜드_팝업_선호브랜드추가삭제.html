@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<a href="#none" onclick="openPopup(favBrandEdit);">popup open</a>
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+
+	<!-- popup -->
+	<div id="favBrandEdit" class="layer_wrap case5">
+		<div class="pop_header">
+			<h2 class="tit">선호브랜드 추가/삭제</h2>
+			<a href="#none" class="btn_close btnClosePop">닫기</a>
+		</div>
+		<div class="pop_content">
+			<div class="brand_edit_notice">
+				<ul class="list_txt_bul">
+					<li>선호브랜드 목록을 최대 8개까지 추가/삭제할 수 있습니다.</li>
+					<li>등록순으로 정렬되며, 첫 번째 브랜드는 브랜드 검색 화면 진입 시 자동으로 차종을 검색합니다.</li>
+					<li>선호브랜드 목록은 모바일 앱과 연동되어 관리됩니다.</li>
+				</ul>
+			</div>
+			<div class="bx_bdr_wrap">
+				<div class="brand_list_wrap edit">
+					<div class="list_top">
+						<strong class="tit">선호브랜드</strong>
+						<span class="txt">등록순 <em>8/8</em></span>
+						<a href="#none" class="btn_del">전체삭제</a>
+					</div>
+					<div class="list_con">
+						<ul>
+							<li><a href="#none" class="ic_brand br_101 del">현대</a></li>
+							<li><a href="#none" class="ic_brand br_189 del">제네시스</a></li>
+							<li><a href="#none" class="ic_brand br_102 del">기아</a></li>
+							<li><a href="#none" class="ic_brand br_115 ">재규어</a></li>
+							<li><a href="#none" class="ic_brand br_116 ">랜드로버</a></li>
+							<li><a href="#none" class="ic_brand br_108 ">벤츠</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="bx_bdr_wrap scroll cover brand_hgt">
+				<div class="mCustomScrollbar" data-mcs-theme="minimal">
+					<div class="brand_list_wrap edit">
+						<div class="list_top">
+							<strong class="tit">국산차</strong>
+							<span class="txt">인기순</span>
+						</div>
+						<div class="list_con">
+							<ul>
+								<li><a href="#none" class="ic_brand br_101 active">현대</a></li>
+								<li><a href="#none" class="ic_brand br_189 off">제네시스</a></li>
+								<li><a href="#none" class="ic_brand br_102 add">기아</a></li>
+								<li><a href="#none" class="ic_brand br_103 del">한국GM</a></li>
+								<li><a href="#none" class="ic_brand br_105">르노삼성</a></li>
+								<li><a href="#none" class="ic_brand br_104">쌍용</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="brand_list_wrap edit">
+						<div class="list_top">
+							<strong class="tit">수입차</strong>
+						</div>
+						<div class="list_con">
+							<ul>
+								<li><a href="#none" class="ic_brand br_115">재규어</a></li>
+								<li><a href="#none" class="ic_brand br_116">랜드로버</a></li>
+								<li><a href="#none" class="ic_brand br_108">벤츠</a></li>
+								<li><a href="#none" class="ic_brand br_107">BMW</a></li>
+								<li><a href="#none" class="ic_brand br_109">아우디</a></li>
+								<li><a href="#none" class="ic_brand br_112">폭스바겐</a></li>
+								<li><a href="#none" class="ic_brand br_123">혼다</a></li>
+								<li><a href="#none" class="ic_brand br_124">도요타</a></li>
+								<li><a href="#none" class="ic_brand br_133">렉서스</a></li>
+								<li><a href="#none" class="ic_brand br_114">포르쉐</a></li>
+								<li><a href="#none" class="ic_brand br_146">캐딜락</a></li>
+								<li><a href="#none" class="ic_brand br_170">지프</a></li>
+
+								<li><a href="#none" class="ic_brand br_110">푸조</a></li>
+								<li><a href="#none" class="ic_brand br_111">사브</a></li>
+								<li><a href="#none" class="ic_brand br_113">피아트</a></li>
+								<li><a href="#none" class="ic_brand br_117">볼보</a></li>
+								<li><a href="#none" class="ic_brand br_118">시트로엥</a></li>
+								<li><a href="#none" class="ic_brand br_119">롤스로이스</a></li>
+								<li><a href="#none" class="ic_brand br_121">크라이슬러</a></li>
+								<li><a href="#none" class="ic_brand br_122">포드</a></li>
+								<li><a href="#none" class="ic_brand br_125">미쓰비시</a></li>
+								<li><a href="#none" class="ic_brand br_126">마쯔다</a></li>
+								<li><a href="#none" class="ic_brand br_127">이스즈</a></li>
+								<li><a href="#none" class="ic_brand br_128">닛산</a></li>
+								<li><a href="#none" class="ic_brand br_129">다이하쓰</a></li>
+								<li><a href="#none" class="ic_brand br_131">란치아</a></li>
+								<li><a href="#none" class="ic_brand br_132">람보르기니</a></li>
+								<li><a href="#none" class="ic_brand br_134">로버</a></li>
+								<li><a href="#none" class="ic_brand br_135">로터스</a></li>
+								<li><a href="#none" class="ic_brand br_136">링컨</a></li>
+								<li><a href="#none" class="ic_brand br_137">마세라티</a></li>
+								<li><a href="#none" class="ic_brand br_138">벤틀리</a></li>
+								<li><a href="#none" class="ic_brand br_139">뷰익</a></li>
+								<li><a href="#none" class="ic_brand br_140">스바루</a></li>
+								<li><a href="#none" class="ic_brand br_141">스즈끼</a></li>
+								<li><a href="#none" class="ic_brand br_142">쉐보레</a></li>
+								<li><a href="#none" class="ic_brand br_143">알파로메오</a></li>
+								<li><a href="#none" class="ic_brand br_144">오펠</a></li>
+								<li><a href="#none" class="ic_brand br_145">올즈모빌</a></li>
+								<li><a href="#none" class="ic_brand br_147">팬더</a></li>
+								<li><a href="#none" class="ic_brand br_148">페라리</a></li>
+								<li><a href="#none" class="ic_brand br_149">폰티악</a></li>
+								<li><a href="#none" class="ic_brand br_150">허머</a></li>
+								<li><a href="#none" class="ic_brand br_151">르노</a></li>
+								<li><a href="#none" class="ic_brand br_152">GMC</a></li>
+								<li><a href="#none" class="ic_brand br_153">인피니티</a></li>
+								<li><a href="#none" class="ic_brand br_154">만</a></li>
+								<li><a href="#none" class="ic_brand br_155">머큐리</a></li>
+								<li><a href="#none" class="ic_brand br_156">애스턴마틴</a></li>
+								<li><a href="#none" class="ic_brand br_160">미니</a></li>
+								<li><a href="#none" class="ic_brand br_161">마이바흐</a></li>
+								<li><a href="#none" class="ic_brand br_162">미쯔오카</a></li>
+								<li><a href="#none" class="ic_brand br_163">부가티</a></li>
+								<li><a href="#none" class="ic_brand br_164">사이언</a></li>
+								<li><a href="#none" class="ic_brand br_165">새턴</a></li>
+								<li><a href="#none" class="ic_brand br_167">어큐라</a></li>
+								<li><a href="#none" class="ic_brand br_168">이베코</a></li>
+								<li><a href="#none" class="ic_brand br_169">스카니아</a></li>
+								<li><a href="#none" class="ic_brand br_171">코닉세그</a></li>
+								<li><a href="#none" class="ic_brand br_172">파가니</a></li>
+								<li><a href="#none" class="ic_brand br_173">맥라렌</a></li>
+								<li><a href="#none" class="ic_brand br_174">스파이커</a></li>
+								<li><a href="#none" class="ic_brand br_181">선롱버스</a></li>
+								<li><a href="#none" class="ic_brand br_190">테슬라</a></li>
+								<li><a href="#none" class="ic_brand br_191">동풍소콘</a></li>
+								<li><a href="#none" class="ic_brand br_192">포톤</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+		<div class="pop_footer">
+			<div class="btn_cen_wrap">
+				<!-- ==============================
+					버튼 비활성 : .btn_col4.disabled
+				============================== -->
+				<a href="#none" class="btn_col4 ty4">저장</a>
+			</div>
+		</div>
+	</div>
+	<!-- //popup -->
+</body>
+</html>

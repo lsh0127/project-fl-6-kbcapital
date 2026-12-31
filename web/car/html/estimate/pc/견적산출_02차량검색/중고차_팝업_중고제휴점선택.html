@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<a href="#none" onclick="openPopup(saleBranchSelect);">popup open</a>
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+
+	<!-- popup -->
+	<div id="saleBranchSelect" class="layer_wrap case2">
+		<div class="pop_header">
+			<h2 class="tit">중고제휴점 선택</h2>
+			<a href="#none" class="btn_close btnClosePop">닫기</a>
+		</div>
+		<div class="pop_content">
+			<div class="article_bdr">
+				<table class="tbl_write">
+					<tbody>
+						<tr>
+							<td>
+								<input type="text" class="w_full" placeholder="중고제휴점 입력" >
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<!-- ==============================
+					버튼 비활성 : .btn_col4.disabled
+				============================== -->
+				<div class="btn_cen_wrap">
+					<a href="#none" class="btn_col6 ty4">검색</a>
+				</div>
+			</div>
+			<div class="tbl_list_scroll scroll sale_branch">
+				<table>
+					<colgroup>
+						<col style="width:100%">
+					</colgroup>
+					<thead>
+						<tr>
+							<th>중고제휴점</th>
+						</tr>
+					</thead>
+				</table>
+				<div class="mCustomScrollbar" data-mcs-theme="minimal">
+					<table>
+						<colgroup>
+							<col style="width:100%">
+						</colgroup>
+						<tbody>
+							<tr>
+								<td class="non_data"><span class="txt_notice bul">중고제휴점을 검색해 주세요.</span></td>
+							</tr>
+							<tr>
+								<td class="txt_l">쌍용자동차 CH00000379 인천연수</td>
+							</tr>
+							<tr class="active">
+								<td class="txt_l">쌍용자동차 CH00000379 인천부평</td>
+							</tr>
+							<tr>
+								<td class="txt_l">쌍용자동차 CH00000379 인천중앙</td>
+							</tr>
+							<tr>
+								<td class="txt_l">쌍용자동차 CH00000379 서인천</td>
+							</tr>
+							<tr>
+								<td class="txt_l">쌍용자동차 CH00000379 인천계양</td>
+							</tr>
+							<tr>
+								<td class="txt_l">쌍용자동차 CH00000379 동인천</td>
+							</tr>
+							<tr>
+								<td class="txt_l">쌍용자동차 CH00000379 인천연수</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+		<div class="pop_footer">
+			<div class="btn_cen_wrap">
+				<!-- ==============================
+					버튼 비활성 : .btn_col4.disabled
+				============================== -->
+				<a href="#none" class="btn_col4 ty4 btnClosePop">확인</a>
+			</div>
+		</div>
+	</div>
+	<!-- //popup -->
+</body>
+</html>

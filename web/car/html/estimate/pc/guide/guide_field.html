@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<div class="cont_top">
+				<h2 class="tit_h2">견적산출</h2>
+			</div>
+
+			<div class=" field_wrap">
+				<dl class="case1">
+					<dt class="txt_req">계약기간</dt>
+					<dd>
+						<select class="w_full">
+							<option>48개월</option>
+						</select>
+					</dd>
+				</dl>
+				<dl class="case2">
+					<dt>적용TR</dt>
+					<dd>
+						<span>1.2%</span>
+					</dd>
+				</dl>
+				<dl>
+					<dt class="txt_req">적용잔가</dt>
+					<dd>
+						<div class="row remain">
+							<span class="bx_txt">기준잔가<br>[30.5 % | 11,000,000 원]</span>
+							<span class="bx_rgt"><a href="#none" class="btn_col1 ty2 rnd">기준잔가 적용</a></span>
+						</div>
+						<div class="row rate">
+							<input type="text" class="w_ty1" placeholder="10"> %
+							<input type="text" class="w_ty2" placeholder="28,000,000"> 원
+						</div>
+					</dd>
+				</dl>
+				<dl>
+					<dt class="txt_req">IRR</dt>
+					<dd>
+						<div class="row irr">
+							<span class="bx_txt">기준 IRR [30.5 %]</span>
+							<span class="bx_rgt"><input type="text" class="w_ty1" placeholder="10"> %</span>
+						</div>
+					</dd>
+				</dl>
+				
+				<dl>
+					<dt>수수료</dt>
+					<dd>
+						<div class="row rate">
+							<input type="text" class="w_ty1" placeholder="10"> %
+							<input type="text" class="w_ty2" placeholder="28,000,000"> 원
+						</div>
+						<div class="toggle_wrap ty2 active">
+							<div class="toggle_top">
+								<div class="bx_tit">
+									<strong class="tit">차량정보</strong>
+								</div>
+								<div class="bx_side">
+									<a href="#none" class="btn_toggle close">토글닫기</a>
+								</div>
+							</div>
+							<div class="toggle_con non_pad">
+								<dl>
+									<dt>AG 수수료</dt>
+									<dd>
+										<div class="row rate">
+											<input type="text" class="w_ty1" placeholder="10"> %
+											<input type="text" class="w_ty2" placeholder="28,000,000"> 원
+										</div>
+									</dd>
+								</dl>
+								<dl>
+									<dt>판매처 수수료</dt>
+									<dd>
+										<div class="row rate">
+											<input type="text" class="w_ty1" placeholder="10"> %
+											<input type="text" class="w_ty2" placeholder="28,000,000"> 원
+										</div>
+									</dd>
+								</dl>
+							</div>
+						</div>
+					</dd>
+				</dl>
+				<dl>
+					<dt>차량시세/판매가격(원)</dt>
+					<dd>
+						<div class="row half">
+							<input type="text" class="txt_r" placeholder="3,000">
+							<input type="text" class="txt_r" placeholder="6,000">
+						</div>
+					</dd>
+				</dl>
+				<dl>
+					<dt>등록명의/지역</dt>
+					<dd>
+						<div class="group_rdo">
+							<label><input type="radio">당사</label>
+							<label><input type="radio">이용자</label>
+						</div>
+						<select>
+							<option>창원</option>
+						</select>
+					</dd>
+				</dl>
+				<dl>
+					<dt>공채 할인율/공채<a href="#none" class="btn_txt_arr">공채율 변경</a></dt>
+					<dd>
+						<div class="row rate">
+							<input type="text" class="w_ty1" placeholder="10"> %
+							<input type="text" class="w_ty2" placeholder="28,000,000"> 원
+						</div>
+					</dd>
+				</dl>
+				<dl>
+					<dt>부대비용(원)</dt>
+					<dd>
+						<div class="row search">
+							<input type="text" placeholder="0">
+						</div>
+					</dd>
+				</dl>
+				<dl>
+					<dt>중고 제휴점</dt>
+					<dd>
+						<div class="row search">
+							<input type="text" value="2020" placeholder="차종/모델명 입력">
+							<a href="#none" class="btn_ic_search">조회</a>
+						</div>
+						<div class="row search">
+							<input type="text" placeholder="중고 제휴점1">
+						</div>
+					</dd>
+				</dl>
+			</div>
+
+			<!-- 하단고정영역 -->
+			<div class="section_btm_fixed">
+				<!-- ==============================
+					견적서요약정보 : .prep_sum_wrap
+					견적서가 있는 경우 : 클래스 추가 : .prep_sum_wrap.active
+					견적서가 없는 경우 : 클래스 삭제 : .active
+				============================== -->
+				<div class="prep_sum_wrap">
+					<div class="group_sum">
+						<div class="estimate_sum_wrap">
+							<div class="group_top">
+								<strong class="tit">견적서 01</strong>
+							</div>
+							<div class="group_con">
+								<dl>
+									<dt>월리스료</dt>
+									<dd><strong>2,400,000</strong> 원</dd>
+									<dt>월납입료</dt>
+									<dd><strong>400,000</strong> 원</dd>
+								</dl>
+							</div>
+							<div class="group_btm">
+								<a href="#none" class="btn_col1 ty2">수수료 계산기</a>
+								<a href="#none" class="btn_col4 ty2">견적확정</a>
+							</div>
+						</div>
+						<div class="estimate_sum_wrap">
+							<div class="group_top">
+								<strong class="tit">견적서 01</strong>
+							</div>
+							<div class="group_con">
+								<dl>
+									<dt>월리스료</dt>
+									<dd><strong>2,400,000</strong> 원</dd>
+									<dt>월납입료</dt>
+									<dd><strong>400,000</strong> 원</dd>
+								</dl>
+							</div>
+							<div class="group_btm">
+								<a href="#none" class="btn_col1 ty2">수수료 계산기</a>
+								<a href="#none" class="btn_col4 ty2">견적확정</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="comn_btm_wrap">
+					<div class="inner">
+						<div class="group_lft">
+							<a href="#none" class="btn_reset">전체 초기화</a>
+						</div>
+						<div class="btn_wrap">
+							<a href="#none" class="btn_col3 ty4 trans">견적서 저장</a>
+							<a href="#none" class="btn_col4 ty4 bold">상담등록</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- //하단고정영역 -->
+		</div>
+	</div>
+	<!-- //container -->
+</body>
+</html>

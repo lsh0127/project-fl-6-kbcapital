@@ -1,0 +1,138 @@
+@charset 'utf-8';
+
+@font-face {/*KB금융 본문체 Light*/
+	font-family:'KBFGTextL';
+	font-style:normal;
+	font-weight:normal;
+	src:url('../../../fonts/KBFGTextL.eot');
+	src:local('※'), url('../../../fonts/KBFGTextL.eot?#iefix') format('embedded-opentype'), url('../../../fonts/KBFGTextL.woff') format('woff')
+}
+
+@font-face {/*KB금융 본문체 Medium*/
+	font-family:'KBFGTextM';
+	font-style:normal;
+	font-weight:normal;
+	src:url('../../../fonts/KBFGTextM.eot');
+	src:local('※'), url('../../../fonts/KBFGTextM.eot?#iefix') format('embedded-opentype'), url('../../../fonts/KBFGTextM.woff') format('woff')
+}
+
+@font-face {/*KB금융 본문체 B*/
+	font-family:'KBFGTextB';
+	font-style:normal;
+	font-weight:normal;
+	src:url('../../../fonts/KBFGTextB.eot');
+	src:local('※'), url('../../../fonts/KBFGTextB.eot?#iefix') format('embedded-opentype'), url('../../../fonts/KBFGTextB.woff') format('woff')
+}
+
+html {font-size:12px;}
+body {}
+body, h1, h2, h3, h4, h5, h6, iframe, fieldset, ul, ol, dl, dt, dd, p, input, button, figure {margin:0; padding:0;}
+body, input, button, select, textarea {font-family:'KBFGTextL', 'dotum', 'sans-serif'; color:#303030; line-height:1.1;}
+h1, h2, h3, h4, h5, h6 {font-weight:normal;}
+h1, h2, h3, h4, h5, h6, input, button, select, textarea {font-size:12px;}
+iframe {width:100%; border:1px solid #DDD;}
+fieldset {border:none;}
+table {table-layout:fixed; border-collapse:collapse; border-spacing:0; width:100%; border:0;}
+ul, ol {list-style:none;}
+legend, caption, hr {overflow:hidden; position:absolute; width:1px; height:1px; clip:rect(1px, 1px, 1px, 1px);}
+img {border:0; vertical-align:top;}
+address, caption, em, strong, th {font-style:normal; font-weight:normal;}
+a, span, strong, em, i {display:inline-block;}
+a {color:#303030; text-decoration:none; text-underline-position:under;}
+a:link,
+a:visited,
+a:active,
+a:hover {color:inherit;}
+:focus {outline:none;}
+
+/*form*/
+::placeholder {color:#909090;}
+input::-ms-clear {display:none;}
+
+input, button, select {box-sizing:border-box; vertical-align:middle; appearance:none; -moz-appearance:none; -ms-appearance:none; -webkit-appearance:none;}
+
+input[type='text']:focus {border-color:#ffcc69; background-color:#fff3dd !important;}
+
+input[type='text'],
+input[type='password'],
+input[type='number'],
+input[type='tel'],
+input[type='date'] {height:30px; padding:0 10px; border-radius:3px; border:1px solid #DDD; background-color:#FFF;}
+
+input[readonly=''],
+input[readonly='readonly'] {border:1px solid #CCC; color:#303030 !important; background-color:#EEE;}
+
+input[type='text']:read-only,
+input[type='password']:read-only,
+input[type='number']:read-only,
+input[type='tel']:read-only,
+input[type='date']:read-only {border:1px solid #CCC; color:#303030 !important; background-color:#EEE;}
+
+input[type='text']:disabled,
+input[type='password']:disabled,
+input[type='number']:disabled,
+input[type='tel']:disabled,
+input[type='date']:disabled {border:1px solid #CCC; color:#b6b6b6 !important; background-color:#EEE}
+
+/* Removes the clear button from date inputs */
+input[type='date']::-webkit-clear-button {display:none;}
+/* Removes the spin button */
+input[type='date']::-webkit-inner-spin-button {display:none;}
+/* Always display the drop down caret */
+input[type='date']::-webkit-calendar-picker-indicator {color:#2c3e50;}
+/* A few custom styles for date inputs */
+input[type='date'] {display:inline-block !important; visibility:visible !important;}
+input[type='date']:focus {box-shadow:none; -webkit-box-shadow:none; -moz-box-shadow:none;}
+
+input[type='button'],
+input[type='submit'],
+button {height:30px; padding:0 5px; border:1px solid #DDD; cursor:pointer; background-color:#FFF;}
+button > * {position:relative;}/* 클릭시 문자 흔들림 방지(ie) */
+::-webkit-file- -button {cursor:pointer;}
+
+select {height:30px; padding:0 30px 0 10px; border-radius:3px; border:1px solid #DDD; background:#FFF url('../images/common/form_selectbox.png') no-repeat center right 10px;}
+select:hover, 
+select:active {/* background-image:url('../images/common/form_slct_up.svg'); */}
+select::-ms-expand {display:none;}
+select:disabled{border:1px solid #CCC; color:#999 !important; background-color:#EEE !important;}
+
+textarea {resize:none; width:100%; line-height:1.5; box-sizing:border-box; padding:10px; border-radius:3px; border:1px solid #DDD;}
+textarea:disabled{border:1px solid #CCC; color:#999 !important; background-color:#EEE !important;}
+
+input[type='radio'] {width:26px; height:26px; border:1px solid #EEE; border-radius:50%; background:#FFF;}
+input[type='radio']:checked {border-color:#EEE; background:#FFF url('../images/common/form_rdo_on.png') no-repeat center center;}
+input[type='radio']:disabled {border-color:#DDD; background:#f8f8f8;}
+input[type='radio']:disabled:checked {background:#f8f8f8 url('../images/common/form_rdo_off.png') no-repeat center center;}
+
+input[type='checkbox'] {width:26px; height:26px; border-radius:3px; border:1px solid #DDD; background-color:#FFF;}
+input[type='checkbox']:checked {background:#FFF url('../images/common/form_chk_on.png') no-repeat center center;}
+input[type='checkbox']:disabled {background:#f8f8f8;}
+input[type='checkbox']:disabled:checked {border-color:#DDD; background:#f8f8f8 url('../images/common/form_chk_off.png') no-repeat center center;}
+
+label input[type='radio'] {margin-right:5px; vertical-align:-9px;}
+label input[type='checkbox'] {margin-right:5px; vertical-align:-7px;}
+.txt_r label input[type='radio'] {margin-right:0; margin-left:5px;}
+.txt_r label input[type='checkbox'] {margin-right:0; margin-left:5px;}
+
+/* 정렬 */
+.txt_l {text-align:left !important;}
+.txt_r {text-align:right !important;}
+.txt_c {text-align:center !important;}
+.ver_t {vertical-align:top !important;}
+.ver_m {vertical-align:middle !important;}
+.fl_l {float:left !important;}
+.fl_r {float:right !important;}
+.cl_b {clear:both !important;}
+
+.ellipsis {display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis}
+.hidden {overflow:hidden; position:absolute !important; width:1px !important; height:1px !important; clip:rect(1px, 1px, 1px, 1px);}
+.blind {display:none !important;}
+
+select.w_full,
+input.w_full {width:100%;}
+select.w_half,
+input.w_half {width:49.5%;}
+
+input.col_ty1 {color:#fa3158;}
+input.bg1,
+select.bg1 {background-color:#FFF !important;}

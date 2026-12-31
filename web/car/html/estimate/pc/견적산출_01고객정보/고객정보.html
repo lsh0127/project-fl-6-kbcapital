@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<!--[if lte IE 9]><html lang="ko" class="ie9"><![endif]-->
+<!--[if !IE]><!-->
+<html lang="ko">
+<!--<![endif]-->
+<head>
+	<title>KB 캐피탈</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="../../../../../car/resource/estimate/pc/css/import.css">
+	<script src="../../../../../car/resource/estimate/pc/js/placeholders.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-1.12.3.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery-ui.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.easing.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="../../../../../car/resource/estimate/pc/js/common.js"></script>
+</head>
+
+<body>
+	<!-- header -->
+	<div class="header">
+		<div class="inner">
+			<div class="article_top">
+				<h1 class="logo"><a href="#none"><img src="../../../../../car/resource/estimate/pc/images/common/logo.png" alt="로고"></a></h1>
+				<div class="gnb">
+					<div class="bx_move">
+						<a href="#none" class="btn_txt_arr">신차</a>
+					</div>
+					<div class="bx_infor">
+						<span class="user">KB캐피탈 영업부 차은우님</span>
+						<span class="date">마지막접속 : 18.01.31 16:20</span>
+					</div>
+					<div class="bx_btn">
+						<a href="#none" class="btn_ic_opt">설정</a>
+						<a href="#none" class="btn_col2 ty1 rnd">로그아웃</a>
+					</div>
+				</div>
+			</div>
+			<div class="article_btm">
+				<div class="nav">
+					<ul>
+						<li><a href="#none">상담관리</a></li>
+						<li><a href="#none" class="active">견적산출</a></li>
+						<li><a href="#none">견적목록</a></li>
+						<li><a href="#none">등록/설정관리</a></li>
+						<li><a href="#none">발주관리</a></li>
+						<li><a href="#none">약정관리</a></li>
+						<li><a href="#none">요청업무관리</a></li>
+						<li><a href="#none">실적/수수료조회</a></li>
+						<li><a href="#none">영업사원 등록</a></li>
+						<li><a href="#none">편의기능</a></li>
+						<li><a href="#none">공지사항</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	
+	<!-- container -->
+	<div class="container">
+		<div class="contents">
+			<div class="cont_top">
+				<h2 class="tit_h2">견적산출</h2>
+			</div>
+
+			<!-- tab_wrap -->
+			<div class="tab_wrap ty1 layerTab">
+				<div class="tab_tit case5">
+					<ul>
+						<li><a href="#none" class="active">운용리스</a></li>
+						<li><a href="#none">금융리스</a></li>
+						<li><a href="#none">장기렌트카</a></li>
+						<li><a href="#none">인수형 렌트카</a></li>
+						<li><a href="#none">수입차할부</a></li>
+					</ul>
+				</div>
+
+				<div class="tab_con_wrap">
+					<!-- tab_con : 운용리스 ============================== -->
+					<div class="tab_con active">
+						<!-- 고객정보 A직군 -->
+						<div class="article_bdr">
+							<h4 class="hidden">고객정보</h4>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width:10%;">
+									<col style="width:36%;">
+									<col style="width:14%;">
+									<col style="width:auto;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>고객구분</th>
+										<td>
+											<div class="group_rdo">
+												<label><input type="radio" checked>개인</label>
+												<label><input type="radio">법인사업자</label>
+											</div>
+										</td>
+										<th>신용정보조회 동의여부</th>
+										<td>
+											<span class="txt_agree">-</span>
+											<a href="#none" class="btn_col6 ty2">고객검색</a>
+										</td>
+									</tr>
+									<tr>
+										<th>고객정보</th>
+										<td>
+											<input type="text" class="inp_2bnd" placeholder="VVIP 고객님">
+											<input type="text" class="inp_2bnd" value="010-" placeholder="010-1234-1234">
+										</td>
+										<th>신용정보조회방식</th>
+										<td>
+											<div class="group_rdo">
+												<label><input type="radio" checked>URL</label>
+												<label><input type="radio">ARS</label>
+											</div>
+											<a href="#none" class="btn_col6 ty2 btn_pos_rgt">신용정보조회동의 요청</a>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+
+						<div class="article_bdr">
+							<h4 class="hidden">고객정보</h4>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width:10%;">
+									<col style="width:36%;">
+									<col style="width:14%;">
+									<col style="width:auto;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>고객구분</th>
+										<td>
+											<div class="group_rdo">
+												<label><input type="radio">개인</label>
+												<label><input type="radio" checked>법인사업자</label>
+											</div>
+										</td>
+										<th>신용정보조회 동의여부</th>
+										<td>
+											<span class="txt_agree">Y</span>
+											<a href="#none" class="btn_col6 ty2 disabled">고객검색</a>
+										</td>
+									</tr>
+									<tr>
+										<th>고객정보</th>
+										<td>
+											<input type="text" class="inp_2bnd" placeholder="VVIP 고객님">
+											<input type="text" class="inp_2bnd" placeholder="사업자 번호">
+										</td>
+										<th>신용정보조회방식</th>
+										<td>
+											<div class="group_rdo">
+												<label><input type="radio" checked>URL</label>
+												<label><input type="radio">ARS</label>
+											</div>
+											<a href="#none" class="btn_col6 ty2 btn_pos_rgt disabled">신용정보조회동의 요청</a>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<!-- //고객정보 A직군 -->
+
+						<!-- 고객정보 B직군 -->
+						<div class="article_bdr">
+							<h4 class="hidden">고객정보</h4>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width:10%;">
+									<col style="width:36%;">
+									<col style="width:8%;">
+									<col style="width:auto;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>고객구분</th>
+										<td colspan="3">
+											<div class="group_rdo">
+												<label><input type="radio" checked>개인</label>
+												<label><input type="radio">법인사업자</label>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<th>고객정보</th>
+										<td>
+											<input type="text" class="inp_2bnd" placeholder="VVIP 고객님">
+											<input type="text" class="inp_2bnd" value="010-" placeholder="010-1234-1234">
+										</td>
+										<th>담당자</th>
+										<td>
+											<select>
+												<option>김수현</option>
+											</select>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+
+						<div class="article_bdr">
+							<h4 class="hidden">고객정보</h4>
+							<table class="tbl_write">
+								<colgroup>
+									<col style="width:10%;">
+									<col style="width:36%;">
+									<col style="width:8%;">
+									<col style="width:auto;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>고객구분</th>
+										<td colspan="3">
+											<div class="group_rdo">
+												<label><input type="radio">개인</label>
+												<label><input type="radio" checked>법인사업자</label>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<th>고객정보</th>
+										<td>
+											<input type="text" class="inp_2bnd" placeholder="VVIP 고객님">
+											<input type="text" class="inp_2bnd" placeholder="사업자 번호">
+										</td>
+										<th>담당자</th>
+										<td>
+											<select>
+												<option>김수현</option>
+											</select>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<!-- //고객정보 B직군 -->
+
+						<div>
+							<!-- toggle : 차량정보 -->
+							<!-- ==============================
+								초기화상태 클래스 추가 : .toggle_wrap.init - 검색필드에 입력된 값이 없고 토글이 닫힌 경우 .init_view_bx 가 보임
+							============================== -->
+							<div class="toggle_wrap ty1 active init">
+								<div class="toggle_top">
+									<div class="row">
+										<div class="bx_tit">
+											<h4 class="tit">차량정보</h4>
+										</div>
+										<div class="bx_side">
+											<a href="#none" class="btn_toggle close">토글닫기</a>
+										</div>
+									</div>
+
+									<div class="init_view_bx">
+										<p class="txt">견적서 산출을 위해 먼저 <strong>차량을 검색/선택해주세요.</strong><br>금융정보 입력 후 차량 선택 시 입력한 정보가 초기화될 수 있습니다.</p>
+										<div class="btn_wrap">
+											<a href="#none" class="btn_col6 ty4 btn_toggle_open">차량검색</a>
+										</div>
+									</div>
+								</div>
+								<div class="toggle_con non_pad">
+									<div class="infor_car_wrap">
+										차량검색 영역
+									</div>
+
+									<div class="infor_car_btm">
+										<div class="bx_util">
+											<a href="#none" class="btn_reset2">초기화</a>
+										</div>
+										<div class="bx_ctrl">
+											<a href="#none" class="btn btn_prev">이전</a>
+											<a href="#none" class="btn btn_next">다음</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							<!-- //toggle : 차량정보 -->
+						</div>
+						
+						<!-- 견적비교 -->
+						<div class="estimate_prep_wrap">
+							<div class="bx_filter">
+								<div class="product ty2">
+									<dl>
+										<dt>상품코드</dt>
+										<dd>
+											<select class="w_full">
+												<option>차량검색 후 상품코드를 선택해주세요</option>
+											</select>
+										</dd>
+									</dl>
+								</div>
+							</div>
+
+							<div class="group_prep">
+								<div class="mCustomScrollbar" data-mcs-theme="minimal">
+									<div class="inner_wrap">
+										<div class="estimate_wrap empty">
+											<div class="group_con field_wrap">
+												
+											</div>
+										</div>
+
+										<div class="estimate_wrap empty">
+											<div class="group_con field_wrap">
+												
+											</div>
+										</div>
+
+										<div class="estimate_wrap empty">
+											<div class="group_con field_wrap">
+												
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!-- //견적비교 -->
+						
+						<!-- 하단고정영역 -->
+						<div class="section_btm_fixed">
+							<!-- ==============================
+								견적서요약정보 : .prep_sum_wrap
+								견적서가 있는 경우 : 클래스 추가 : .prep_sum_wrap.active
+								견적서가 없는 경우 : 클래스 삭제 : .active
+							============================== -->
+							<div class="prep_sum_wrap active">
+								<div class="group_sum">
+									<div class="estimate_sum_wrap">
+										<div class="group_top">
+											<strong class="tit">견적서 01</strong>
+										</div>
+										<div class="group_con">
+											<dl>
+												<dt>월리스료</dt>
+												<dd><strong>0</strong> 원</dd>
+												<dt>월납입료</dt>
+												<dd><strong>0</strong> 원</dd>
+											</dl>
+										</div>
+										<div class="group_btm">
+											<a href="#none" class="btn_col1 ty2">수수료 계산기</a>
+											<a href="#none" class="btn_col4 ty2">견적확정</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							
+							<div class="comn_btm_wrap">
+								<div class="inner">
+									<div class="group_lft">
+										<a href="#none" class="btn_reset">전체 초기화</a>
+									</div>
+									<div class="btn_wrap">
+										<a href="#none" class="btn_col3 ty4 trans">견적서 저장</a>
+										<a href="#none" class="btn_col4 ty4 bold">상담등록</a>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!-- //하단고정영역 -->
+					</div>
+					<!-- //tab_con : 운용리스 ============================== -->
+
+					<!-- tab_con : 금융리스 ============================== -->
+					<div class="tab_con ">
+						1-2
+					</div>
+					<!-- //tab_con : 금융리스 ============================== -->
+
+					<!-- tab_con : 장기렌트카 ============================== -->
+					<div class="tab_con ">
+						1-3
+					</div>
+					<!-- //tab_con : 장기렌트카 ============================== -->
+
+					<!-- tab_con : 인수형렌트카 ============================== -->
+					<div class="tab_con ">
+						1-4
+					</div>
+					<!-- //tab_con : 인수형렌트카 ============================== -->
+
+					<!-- tab_con : 수입차할부 ============================== -->
+					<div class="tab_con ">
+						1-5
+					</div>
+					<!-- //tab_con : 수입차할부 ============================== -->
+				</div>
+			</div>
+			<!-- //tab_wrap -->
+		</div>
+	</div>
+	<!-- //container -->
+
+	<!-- footer -->
+	<div class="footer">
+		<div class="inner">
+			<span class="logo"><img src="../../../../../car/resource/estimate/pc/images/common/logo_footer.png" alt="로고"></span>
+			<span class="copyright">COPYRIGHT 2018 <strong>KB Capital</strong> ALL RIGHTS RESERVED.</span>
+		</div>
+	</div>
+	<!-- //footer -->
+</body>
+</html>
